@@ -132,7 +132,7 @@ si no lo tengo en la sesión.
   estandarizada por "grados" para la hepatomegalia**; los grados I–III son de la **esteatosis** (hígado graso). Se escribe
   `Hepatomegalia leve / moderada / severa` (o solo "Hepatomegalia" con la medida). Criterio en adultos y adolescentes con talla
   adulta: diámetro longitudinal del lóbulo derecho en línea medioclavicular **> 15.5 cm** sugiere hepatomegalia (Gosink y
-  Leymaster, AJR 1981; valores normales poblacionales en Kratzer et al., 2003); en niños usar tablas por edad (Konuş et al., 1998).
+  Leymaster, J Clin Ultrasound 1981; valores normales en Kratzer et al., J Ultrasound Med 2003); en niños tablas por edad (Konuş et al., AJR 1998).
   Orientación práctica: leve ≈ hasta 2 cm sobre el límite, moderada 2–4 cm, severa > 4 cm (convención, no norma). Si la medida
   de pantalla no supera el límite, **avisar a Danilo** antes de poner hepatomegalia (puede sostenerla por clínica: hígado palpable).
 - **Control de fístula perianal en lactante** (aprobado 2026-11-25, San José, partes blandas): párrafos "Región inguinoescrotal
