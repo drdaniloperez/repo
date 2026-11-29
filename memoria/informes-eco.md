@@ -139,6 +139,10 @@ si no lo tengo en la sesión.
   litiasis de [X] cm a nivel de unión ureteropiélica que deja sombra acústica posterior, con dilatación pielocalicial moderada";
   conclusión `Litiasis en unión ureteropiélica izquierda con dilatación pielocalicial moderada.`; `Nota:` "paciente con dolor en
   flanco izquierdo de [N] día(s) de evolución, con hallazgos sugestivos de cólico nefrítico izquierdo." (sin recomendación si no la dicta).
+- **Gastroenteritis pediátrica** (aprobado 2026-11-29, San José, 7 años): Intestino "peristaltismo aumentado, con presencia de
+  abundantes gases y heces semisólidas, con edema interasa a predominio de asa delgada sugestivo de gastroenteritis, sin evidencia
+  de líquido libre…" → `Edema interasa a predominio de asa delgada sugestivo de gastroenteritis.` + `Nota:` "se sugiere valoración
+  pediátrica." San José corta el nombre en pantalla a 13 letras (ADRIANAREINOZ): confirmar el apellido completo.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
