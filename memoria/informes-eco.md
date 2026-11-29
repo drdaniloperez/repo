@@ -125,9 +125,16 @@ si no lo tengo en la sesión.
 - **Dengue con signos de alarma** (aprobado 2026-11-23, San José, 16 años): lo que importa es hígado y bazo → describirlos con
   detalle (plantilla de "énfasis hepático") y dejar constancia de lo negativo: sin líquido perihepático ni periesplénico, sin líquido
   libre, vesícula de paredes delgadas. Hepatomegalia: "forma conservada, de tamaño aumentado para edad y estatura, de medidas LD…"
-  → `Hepatomegalia grado I.` Bazo: "de forma y tamaño normal… de contornos regulares, parénquima homogéneo de ecogenicidad
+  → `Hepatomegalia leve.` (antes "grado I"; ver regla siguiente) Bazo: "de forma y tamaño normal… de contornos regulares, parénquima homogéneo de ecogenicidad
   conservada… sin líquido periesplénico." Diarrea: Intestino "con presencia de gases y heces semilíquidas en lumen intestinal".
   `Nota:` "se sugiere valoración por pediatría." (Hepatomegalia/esplenomegalia: comprobar con LD/bazo de la foto.)
+- **Clasificación de la hepatomegalia** (Danilo pidió verificarlo, 2026-11-29): en ecografía **no existe una clasificación
+  estandarizada por "grados" para la hepatomegalia**; los grados I–III son de la **esteatosis** (hígado graso). Se escribe
+  `Hepatomegalia leve / moderada / severa` (o solo "Hepatomegalia" con la medida). Criterio en adultos y adolescentes con talla
+  adulta: diámetro longitudinal del lóbulo derecho en línea medioclavicular **> 15.5 cm** sugiere hepatomegalia (Gosink y
+  Leymaster, AJR 1981; valores normales poblacionales en Kratzer et al., 2003); en niños usar tablas por edad (Konuş et al., 1998).
+  Orientación práctica: leve ≈ hasta 2 cm sobre el límite, moderada 2–4 cm, severa > 4 cm (convención, no norma). Si la medida
+  de pantalla no supera el límite, **avisar a Danilo** antes de poner hepatomegalia (puede sostenerla por clínica: hígado palpable).
 - **Control de fístula perianal en lactante** (aprobado 2026-11-25, San José, partes blandas): párrafos "Región inguinoescrotal
   izquierda:" (trayecto fistuloso perianal obliterado, sin colecciones ni absceso), "Bolsa escrotal izquierda y testículo:" (formato
   testicular, "sin absceso peritesticular ni líquido perilesional") y "Región inguinal izquierda:" (ganglios ovalados de tamaño
