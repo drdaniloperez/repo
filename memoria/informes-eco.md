@@ -164,6 +164,12 @@ si no lo tengo en la sesión.
   Litos: **si hay varios en un riñón, poner solo el más grande con 2 decimales como en pantalla (0.45 cm)**. `Nota:` "se sugiere
   valoración por urología." Para que firma y RIF quepan en la pág. 1 con tanto texto: interlineado sencillo, 2 pt después, margen
   inferior 0.8 cm, sello al 80 %, y suprimir frases secundarias de plantilla (no hallazgos).
+- **Renal pediátrico con ureteropielocalectasia** (aprobado 2026-11-30, Colina, 13 años, asintomático): riñón con descripción de
+  "énfasis renal" + "con presencia de microlitiasis de [X] cm, con dilatación pielocalicial moderada que involucra porción proximal
+  del uréter, con pelvis renal de [P] cm de diámetro anteroposterior y uréter proximal de [U] cm de calibre" (fotos rotuladas "U").
+  Conclusión `1) Microlitiasis renal bilateral, RD: [X] cm, RI: [Y] cm.` `2) Dilatación pielocalicial moderada derecha que involucra
+  porción proximal de uréter.` + `Nota:` "paciente asintomático. Se sugiere eco control en 6 meses." Medida dictada de lito manda
+  sobre la de pantalla. El grado (leve/moderada) se pregunta si no lo dicta.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
