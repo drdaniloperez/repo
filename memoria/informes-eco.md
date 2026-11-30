@@ -170,6 +170,12 @@ si no lo tengo en la sesión.
   Conclusión `1) Microlitiasis renal bilateral, RD: [X] cm, RI: [Y] cm.` `2) Dilatación pielocalicial moderada derecha que involucra
   porción proximal de uréter.` + `Nota:` "paciente asintomático. Se sugiere eco control en 6 meses." Medida dictada de lito manda
   sobre la de pantalla. El grado (leve/moderada) se pregunta si no lo dicta.
+- **Eco VESICAL en hombre con HPB** (Danilo, 2026-11-30, Colina): **no poner párrafo de Próstata** (el eco es vesical); mencionarla
+  de forma somera dentro de Vejiga: "Piso vesical con deformidad parcial por impronta de próstata aumentada de tamaño (vol. [N] cm³,
+  IPP: [N] cm)." + "Medidas: L x T x AP cm.    Vol. Pre Miccional: [N] cc aprox.    Vol. Post Miccional: [N] cc aprox. (residuo no
+  significativo)." (foto "V POST MICCIONAL"). Conclusión `1) Vejiga de características normales con deformidad parcial del piso
+  vesical.` `2) Hiperplasia prostática grado II.` + "Se sugiere valoración por urología oportuna." (solo en el vesical, no en el renal
+  del mismo paciente).
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
