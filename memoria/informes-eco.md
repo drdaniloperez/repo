@@ -176,6 +176,15 @@ si no lo tengo en la sesión.
   significativo)." (foto "V POST MICCIONAL"). Conclusión `1) Vejiga de características normales con deformidad parcial del piso
   vesical.` `2) Hiperplasia prostática grado II.` + "Se sugiere valoración por urología oportuna." (solo en el vesical, no en el renal
   del mismo paciente).
+- **Defecto aponeurótico umbilical en adolescente** (aprobado 2026-11-30, Colina, 15 años, partes blandas, transductor LINEAL 7.5MHz):
+  "Región umbilical: piel de eco patrón normal, tejido celular subcutáneo con escaso tejido adiposo, ecogenicidad conservada, músculos
+  rectos anteriores de patrón fibrilar conservado, con elementos vasculares indemnes, se explora región umbilical en donde se evidencia
+  defecto aponeurótico umbilical de [X] cm de diámetro, de bordes bien definidos, doloroso a la palpación, con protrusión de estructuras
+  abdominales al aplicar maniobra de Valsalva, sin colecciones ni signos inflamatorios en tejidos adyacentes." → `1) Defecto
+  aponeurótico umbilical de [X] cm con protrusión de estructuras abdominales al aplicar maniobra de Valsalva.` + `Nota:` "se sugiere
+  valoración por cirugía general." (adolescente/adulto; pediátrica si es niño). Preguntar dolor y contenido/Valsalva si no lo dicta.
+  Una sola imagen: quitar la tabla de imágenes y ponerla en párrafo centrado de 10.5 cm, 16 pt antes, en la pág. 1. Conclusión
+  que ocupa 2 líneas: sangría francesa 2.54 cm para que la 2.ª línea quede alineada.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
