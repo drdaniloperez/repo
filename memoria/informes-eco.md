@@ -190,6 +190,12 @@ si no lo tengo en la sesión.
   Tubulopatía pediátrica con dilatación asimétrica (aprobado, Colina, 8 años): `1) Microlitiasis renal bilateral.`
   `2) Dilatación pielocalicial moderada derecha sugestiva de tubulopatía renal.` `3) Dilatación pielocalicial leve izquierda
   sugestiva de tubulopatía renal.` + "Se sugiere valoración por nefrología o urología pediátrica."
+- **Eco abdominal neonatal normal** (aprobado 2026-11-30, San José, 5 días, Ci "menor"): órganos "de tamaño y forma acorde a la
+  edad" con las medidas de pantalla (mm → cm); hígado con "vías biliares intra y extrahepáticas no dilatadas"; vesícula "visible…
+  de paredes delgadas… colédoco de calibre conservado"; riñones "con adecuada diferenciación córtico-medular (pirámides medulares
+  hipoecogénicas propias del neonato), sin presencia de litiasis ni Pielocalectasia"; bazo en dos tramos sumados. Conclusión dictada
+  `1) Estudio ecográfico dentro de límites normales, sin dilatación de vía biliar.` Si las fotos tardan, ofrecer borrador sin
+  medidas mientras llegan (no inventar medidas).
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
