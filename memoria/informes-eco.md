@@ -150,6 +150,13 @@ si no lo tengo en la sesión.
   abundantes gases y heces semisólidas, con edema interasa a predominio de asa delgada sugestivo de gastroenteritis, sin evidencia
   de líquido libre…" → `Edema interasa a predominio de asa delgada sugestivo de gastroenteritis.` + `Nota:` "se sugiere valoración
   pediátrica." San José corta el nombre en pantalla a 13 letras (ADRIANAREINOZ): confirmar el apellido completo.
+- **Prostático HPB grado I detallado** (aprobado 2026-11-30, Colina, 59 años): "Próstata: de tamaño ligeramente aumentado para la
+  edad, de forma ovoidea y simétrica, de medidas long… trans… oblicua…, de contornos regulares y bordes bien definidos, cápsula
+  íntegra, parénquima heterogéneo a expensas de la zona de transición (glándula central), sin imágenes nodulares ni calcificaciones
+  en su interior. Ecogenicidad conservada, sin signos de infiltración de la grasa periprostática, que no deforma piso de vejiga."
+  + "Vol prostático: [N] cm³" + "IPP: [N] cm" debajo del volumen (2.ª foto, medida pequeña) → `Conclusión: Hiperplasia prostática
+  grado I.` (sin número). Consona N9: D1/D2/D3 = long/trans/oblicua + Vol. Sin línea vacía entre IPP y Conclusión (uniforme);
+  imágenes a 8.5 cm con `agrandar_imagenes.py` para separarlas de la firma; todo en 1 página.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
