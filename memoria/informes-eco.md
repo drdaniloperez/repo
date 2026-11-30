@@ -196,6 +196,19 @@ si no lo tengo en la sesión.
   hipoecogénicas propias del neonato), sin presencia de litiasis ni Pielocalectasia"; bazo en dos tramos sumados. Conclusión dictada
   `1) Estudio ecográfico dentro de límites normales, sin dilatación de vía biliar.` Si las fotos tardan, ofrecer borrador sin
   medidas mientras llegan (no inventar medidas).
+- **Colelitiasis para cirugía — énfasis hepático y de vías biliares** (aprobado 2026-11-30, San José, 21 años): lo que pide el
+  cirujano: **grosor de pared vesicular, tamaño de los litos y estado de la vía biliar intra/extrahepática**. Título "INFORME
+  ECOGRÁFICO ABDOMINAL CON ÉNFASIS HEPÁTICO Y DE VÍAS BILIARES". Vesícula: "de medidas long… trans…, de paredes engrosadas de forma
+  difusa, con grosor de pared de [a], [b], [c] y [d] cm en sus distintos segmentos (normal < 0.3 cm), con presencia de barro biliar en
+  su porción declive y múltiples imágenes ecogénicas… que dejan sombra acústica posterior, compatibles con litos, los de mayor tamaño
+  de [X] y [Y] cm, sin líquido perivesicular, sin signos ecográficos sugestivos de colecistitis." + párrafo propio **"Vías biliares:"**
+  ("vías biliares intrahepáticas no dilatadas, conducto colédoco con dilatación parcial, de [N] cm de calibre, sin evidencia de
+  imágenes litiásicas en su trayecto visible"). Conclusión (cada punto en UNA línea): `1) Litiasis vesicular múltiple (lito mayor X cm)
+  con barro biliar y paredes engrosadas.` `2) Conducto colédoco con dilatación parcial de 0.5 cm.` `3) Vía biliar intrahepática no
+  dilatada, sin signos ecográficos sugestivos de colecistitis.` + "Se sugiere valoración por cirugía y conducta oportuna."
+  Colédoco: normal adulto ≤ ~0.6 cm; si dicta "0.5 milímetros" es 0.5 cm (confirmar). No inventar calibre si no lo dicta/mide.
+- **Conclusiones en una sola línea** (Danilo, 2026-11-30): que ningún punto de la conclusión se parta dejando "cm." suelto en la
+  línea siguiente; acortar/reordenar o separar en puntos, y llevar los detalles a la descripción.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
