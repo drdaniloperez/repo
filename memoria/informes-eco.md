@@ -157,6 +157,13 @@ si no lo tengo en la sesión.
   + "Vol prostático: [N] cm³" + "IPP: [N] cm" debajo del volumen (2.ª foto, medida pequeña) → `Conclusión: Hiperplasia prostática
   grado I.` (sin número). Consona N9: D1/D2/D3 = long/trans/oblicua + Vol. Sin línea vacía entre IPP y Conclusión (uniforme);
   imágenes a 8.5 cm con `agrandar_imagenes.py` para separarlas de la firma; todo en 1 página.
+- **Abdominopélvico de hombre con próstata** (aprobado 2026-11-30, Colina, 56 años): orden H → VB → P → RD → RI(+B en la misma
+  foto) → COLITIS → V → próstata → IPP. Vejiga con pared medida 0.7 cm: "de paredes semi engrosadas de 0.7 cm" **solo en la
+  descripción, no en la conclusión**. Próstata con la descripción detallada del prostático (grado II: "de tamaño aumentado para la edad,
+  de forma redondeada…, que deforma levemente piso de vejiga") y **"Vol prostático: [N] cm³    IPP: [N] cm" en la misma línea**.
+  Litos: **si hay varios en un riñón, poner solo el más grande con 2 decimales como en pantalla (0.45 cm)**. `Nota:` "se sugiere
+  valoración por urología." Para que firma y RIF quepan en la pág. 1 con tanto texto: interlineado sencillo, 2 pt después, margen
+  inferior 0.8 cm, sello al 80 %, y suprimir frases secundarias de plantilla (no hallazgos).
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
