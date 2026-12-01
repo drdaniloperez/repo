@@ -226,6 +226,12 @@ si no lo tengo en la sesión.
   profundos, sin colecciones ni signos inflamatorios en tejidos adyacentes, sugestiva de lipoma." → `1) Lesión tipo lipoma en región
   [zona] de [a] x [b] cm.` + "Se sugiere valoración por cirugía general y conducta oportuna." Preguntar dolor/movilidad/doppler si no
   los dicta. 2 fotos (LIPOMA + región) a 7.6 cm, todo en 1 página.
+- **Abdominopélvico de niña prepuberal** (aprobado 2026-12-01, San José, 5 años): "Útero y ovarios: se evidencia útero de configuración
+  prepuberal acorde a la edad, de bordes regulares, miometrio homogéneo, de medidas [L] x [AP] cm; ovario derecho de forma ovalada,
+  bordes bien definidos, de medidas [a] x [b] cm, parénquima homogéneo; ovario izquierdo …" (foto "U … OI" + foto "OD"). La foto
+  rotulada "INTESTINO" puede ser solo de muestra (no implica hallazgo): preguntar si se ve algo raro. Tubulopatía: `1) Microlitiasis
+  renal derecha de [X] cm.` `2) Dilatación pielocalicial leve bilateral sugestiva de tubulopatía renal bilateral.` + `Nota:` "se sugiere
+  valoración pediátrica." Si Danilo se refiere a un "segundo hallazgo" que no dictó, pedirle los hallazgos antes de armar.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
