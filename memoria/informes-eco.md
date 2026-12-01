@@ -19,6 +19,13 @@ Nunca guardar aquí datos de pacientes (el repo es público).
   grises, conserva rótulos amarillos/verdes y barras del equipo, reduce ruido, CLAHE y enfoque; guarda PNG) y usar `hq/*.png`.
   Si las fotos se ven bien y se leen, dejarlas como están (no mejorar por defecto).
 
+## Negritas (Danilo, 2026-12-01 — "guarda esa característica para el futuro")
+- En TODOS los informes ecográficos: **negrita SOLO en los rótulos de los órganos** ("Hígado:", "Vesícula Biliar:", "Páncreas:",
+  "Riñón Derecho:", "Riñón Izquierdo:", "Bazo:", "Intestino:", "Vejiga:", "Vías biliares:", "Región …:", etc.) **y en "Conclusión:"**.
+  Introducción, descripciones, puntos de la conclusión, "Resto de estructuras…" y recomendaciones en texto normal ("Nota:" sigue en
+  negrita como rótulo). Título, tabla de datos y bloque de firma quedan como en el modelo. Aplicar tras generar el .docx:
+  `python3 scripts/negritas_organos.py "<informe>.docx"` (el modelo de San José trae todo en negrita; esto lo corrige).
+
 ## Bloque de firma (pedido por Danilo el 2026-11-08)
 - "Dr. Danilo Pérez T." / "CIRUJANO PEDIATRA-ECOGRAFISTA" **pegadito**: interlineado sencillo, espacio
   antes/después 0, centrado, para que no ocupe espacio. Si no hay imagen de firma/sello ni MPPS/CMA/RIF, solo esas dos líneas.
