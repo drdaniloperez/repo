@@ -26,6 +26,16 @@ Nunca guardar aquí datos de pacientes (el repo es público).
   negrita como rótulo). Título, tabla de datos y bloque de firma quedan como en el modelo. Aplicar tras generar el .docx:
   `python3 scripts/negritas_organos.py "<informe>.docx"` (el modelo de San José trae todo en negrita; esto lo corrige).
 
+## Logo personal "DP" y Unidad Médica Pediátrica M.A (Danilo, 2026-12-01)
+- Danilo tiene un **logo personal "DP"** (círculo negro, "DR. DANILO PÉREZ T. · CIRUJANO PEDIATRA", bisturí). Ponerlo **SOLO en los
+  informes en que él lo pida**. Va en el **extremo superior DERECHO**; el logo de la institución en el **extremo superior IZQUIERDO**,
+  ambos de 3.2 cm de alto. Script: `scripts/membrete_dos_logos.py "<docx>" <logo_institucion.png> <logo_dp.png>` (tras generar el
+  .docx con el modelo de San José y aplicar negritas). Recortar el borde blanco del logo DP para que el círculo iguale al otro.
+- **Unidad Médica Pediátrica M.A** (C.C. Peñón del Faro): otro centro donde informa; equipo viejo (pantalla "HOSPITAL: MARIA ARR",
+  sin medidas ni fecha) → medidas normales para la edad si él lo pide y fecha de hoy. Membrete: su logo redondo a la izquierda + DP.
+- Las imágenes de ambos logos **no se guardan en el repo** (es público, igual que firma y sello): pedírselas al inicio si no están
+  en la sesión.
+
 ## Bloque de firma (pedido por Danilo el 2026-11-08)
 - "Dr. Danilo Pérez T." / "CIRUJANO PEDIATRA-ECOGRAFISTA" **pegadito**: interlineado sencillo, espacio
   antes/después 0, centrado, para que no ocupe espacio. Si no hay imagen de firma/sello ni MPPS/CMA/RIF, solo esas dos líneas.
