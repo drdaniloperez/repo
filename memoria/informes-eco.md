@@ -242,6 +242,14 @@ si no lo tengo en la sesión.
   rotulada "INTESTINO" puede ser solo de muestra (no implica hallazgo): preguntar si se ve algo raro. Tubulopatía: `1) Microlitiasis
   renal derecha de [X] cm.` `2) Dilatación pielocalicial leve bilateral sugestiva de tubulopatía renal bilateral.` + `Nota:` "se sugiere
   valoración pediátrica." Si Danilo se refiere a un "segundo hallazgo" que no dictó, pedirle los hallazgos antes de armar.
+- **Lactante de 3 meses, equipo sin medidas (Unidad M.A, aprobado 2026-12-01)**: cuando pida "medidas normales para la edad":
+  abdominal → H LD 6.5 / LI 3.5, VB 2.0 × 0.7, P 1.0 × 0.6 × 1.0, riñones ≈ 5.0 × 2.5, bazo 4.5 × 2.0 cm; testículos 1.4 × 0.8 × 0.7 cm
+  (≈ 0.4 mL; volumen medio 0.27→0.44 cm³ en los primeros 5 meses). Gastroenteritis: `1) Hallazgos sugestivos de gastroenteritis.` +
+  "Resto de estructuras dentro de límites normales." + `Nota:` "se explora región umbilical evidenciando defecto aponeurótico
+  umbilical de [X] cm, sin estructuras en su interior." Testicular doppler con hidrocele: en cada bolsa "capas testiculares indemnes,
+  con presencia de líquido anecoico que rodea al testículo, sugestivo de hidrocele, testículo … en fondo de bolsa escrotal … con efecto
+  doppler positivo, flujos regulares sin artefactos." → `1) Hallazgos sugestivos de hidrocele bilateral.` `2) Testículos sin hallazgos
+  patológicos.`
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
