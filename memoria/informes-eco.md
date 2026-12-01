@@ -331,7 +331,7 @@ eco abdominal + resumen de ingreso, aunque solo mencione uno. Ambos con la fecha
 
 ## Base de datos de informes realizados (creada 2026-11-14)
 - En el cerebro: carpeta **`base-de-datos-de-informes-realizados/`**, un CSV por clínica: `clinicas-colina.csv` y
-  `policlinica-san-jose.csv` (n, fecha, estudio; SIN nombres porque el repo es público). Danilo dice en cada informe
+  `policlinica-san-jose.csv` y `unidad-medica-pediatrica-ma.csv` (n, fecha, estudio; SIN nombres porque el repo es público). Danilo dice en cada informe
   si es Clínicas Colina o San José. **Después de cada informe final, añadir la fila en el CSV de su clínica, commit y push.**
   Los reportes salen de estos CSV.
 - Excel con nombres "Base de datos de informes realizados.xlsx" (una hoja por clínica + Resumen): lo guarda Danilo;

@@ -19,7 +19,7 @@ from openpyxl.styles import Alignment, Border, Font, PatternFill, Side
 from openpyxl.worksheet.datavalidation import DataValidation
 
 COLS = [("N°", 6), ("Paciente", 28), ("Tipo de estudio ecográfico", 30), ("Fecha realizado", 15), ("Centro", 18)]
-CENTROS = ["Clínicas Colina", "Policlínica San José"]
+CENTROS = ["Clínicas Colina", "Policlínica San José", "Unidad Médica Pediátrica M.A"]
 ESTUDIOS = ["Abdominal", "Abdominal con énfasis renal", "Abdominopélvico", "Renal", "Vesical", "Prostático",
             "Tiroideo", "Mamario", "Partes blandas", "Pélvico", "Testicular", "Otro"]
 MAXR = 2000
@@ -45,7 +45,8 @@ def escribir_fila(ws, fila, n, r):
     celda(ws, fila, 5, r["centro"], h="center")
 
 
-HOJAS = {"Clínicas Colina": "Clínicas Colina", "Policlínica San José": "San José"}
+HOJAS = {"Clínicas Colina": "Clínicas Colina", "Policlínica San José": "San José",
+         "Unidad Médica Pediátrica M.A": "Unidad Médica M.A"}
 
 
 def hoja_clinica(wb, nombre, filas, primera=False):
@@ -93,6 +94,8 @@ def crear(datos, salida):
 def agregar(registro, datos):
     wb = load_workbook(registro)
     for r in datos:
+        if HOJAS[r["centro"]] not in wb.sheetnames:  # centro nuevo: crear su hoja con el mismo formato
+            hoja_clinica(wb, HOJAS[r["centro"]], [])
         ws = wb[HOJAS[r["centro"]]]
         ultima = max((x for x in range(2, MAXR + 1) if ws.cell(x, 4).value), default=1)
         escribir_fila(ws, ultima + 1, int(ws.cell(ultima, 1).value or 0) + 1, r)
