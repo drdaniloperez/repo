@@ -98,7 +98,7 @@ def agregar(registro, datos):
             hoja_clinica(wb, HOJAS[r["centro"]], [])
         ws = wb[HOJAS[r["centro"]]]
         ultima = max((x for x in range(2, MAXR + 1) if ws.cell(x, 4).value), default=1)
-        escribir_fila(ws, ultima + 1, int(ws.cell(ultima, 1).value or 0) + 1, r)
+        escribir_fila(ws, ultima + 1, (int(ws.cell(ultima, 1).value or 0) if ultima > 1 else 0) + 1, r)
     wb.save(registro)
 
 
