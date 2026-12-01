@@ -219,6 +219,13 @@ si no lo tengo en la sesión.
 - **Colitis con heces en colon** (Danilo, 2026-12-01): escribir **"heces sólidas"**, no "heces duras" (Intestino: "…con presencia
   de gases y heces sólidas en colon derecho, con engrosamiento de pared y edema de asas colónicas moderado sugestivo de colitis…" →
   `Colitis moderada con heces sólidas en colon derecho.`).
+- **Partes blandas: lipoma** (aprobado 2026-12-01, San José, adulto, L742): "Región [zona]: piel de eco patrón normal, tejido celular
+  subcutáneo donde se evidencia lesión de forma ovalada y alargada, paralela a la piel, isoecogénica a ligeramente hiperecogénica
+  respecto a la grasa subcutánea, con finas estriaciones ecogénicas lineales en su interior, de bordes regulares bien definidos, de
+  medidas [a] x [b] cm, no dolorosa, semimóvil, sin flujo al doppler al momento de la evaluación, sin relación con planos musculares
+  profundos, sin colecciones ni signos inflamatorios en tejidos adyacentes, sugestiva de lipoma." → `1) Lesión tipo lipoma en región
+  [zona] de [a] x [b] cm.` + "Se sugiere valoración por cirugía general y conducta oportuna." Preguntar dolor/movilidad/doppler si no
+  los dicta. 2 fotos (LIPOMA + región) a 7.6 cm, todo en 1 página.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
