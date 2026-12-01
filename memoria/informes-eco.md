@@ -209,6 +209,9 @@ si no lo tengo en la sesión.
   Colédoco: normal adulto ≤ ~0.6 cm; si dicta "0.5 milímetros" es 0.5 cm (confirmar). No inventar calibre si no lo dicta/mide.
 - **Conclusiones en una sola línea** (Danilo, 2026-11-30): que ningún punto de la conclusión se parta dejando "cm." suelto en la
   línea siguiente; acortar/reordenar o separar en puntos, y llevar los detalles a la descripción.
+- **Colitis con heces en colon** (Danilo, 2026-12-01): escribir **"heces sólidas"**, no "heces duras" (Intestino: "…con presencia
+  de gases y heces sólidas en colon derecho, con engrosamiento de pared y edema de asas colónicas moderado sugestivo de colitis…" →
+  `Colitis moderada con heces sólidas en colon derecho.`).
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
