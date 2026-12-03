@@ -250,6 +250,14 @@ si no lo tengo en la sesión.
   con presencia de líquido anecoico que rodea al testículo, sugestivo de hidrocele, testículo … en fondo de bolsa escrotal … con efecto
   doppler positivo, flujos regulares sin artefactos." → `1) Hallazgos sugestivos de hidrocele bilateral.` `2) Testículos sin hallazgos
   patológicos.`
+- **Tiroides con quistes simples, descripción detallada** (aprobado 2026-12-03, San José, 17 años, L741 con doppler color): cada lóbulo
+  "imagen transversal de forma piramidal con base superior, de contornos regulares y bordes finos bien definidos, cápsula íntegra,
+  parénquima de patrón granular fino, homogéneo, isoecogénico respecto a la musculatura pretiroidea, de medidas [A] x [B] x [C] cm,
+  con volumen aproximado de [V] cm³ (A×B×C×0.52) … Con flujo doppler positivo, vascularidad parenquimatosa habitual con flujo laminar
+  sin alteraciones. Relación conservada con tráquea y paquete vascular carotídeo-yugular." Quistes: "Se evidencian 2 quistes simples
+  … Quiste 1: a x b cm, Quiste 2: c x d cm." → `1) Quistes tiroideos simples derechos de … cm y … cm.` + **Tirads 2** + `Nota:` "se
+  sugiere eco tiroideo control en 1 año." **No poner "Volumen tiroideo total"** (lo pidió quitar): con medidas solo transversales
+  (sin longitud craneocaudal) el volumen sale falsamente bajo → avisar a Danilo si pide volumen sin corte longitudinal.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
