@@ -29,7 +29,7 @@ disponible desde cualquier dispositivo y en las sesiones en la nube.
 | Skill | `crear-herramienta` | Crea skills, agentes y ajustes dentro del cerebro |
 | Skill | `informe-medico` | Redacta informes médicos, ecos, hospitalización, extensión y operatorios con mi formato; pide lo que falte; recorta las fotos de la pantalla del eco, extrae medidas y arma el Word |
 | Skill | `horario-cirugia-pediatrica` | Horario mensual (PNG + PDF con logo PDVSA) de guardias, quirófanos y consultas de Cirugía Pediátrica del Hospital Jesús Farías, con rotación continua |
-| Skill | `diagnostico-medico` | Razonamiento diagnóstico y segunda opinión de imágenes (mamografía, Rx, eco, TAC) y casos clínicos, con diferencial, clasificaciones y fuentes |
+| Skill | `diagnostico-medico` | Razonamiento diagnóstico y segunda opinión de imágenes (mamografía, Rx, eco, TC) y casos clínicos de cirugía pediátrica y de adultos, con diferencial, clasificaciones, conducta quirúrgica y fuentes |
 | Agente | `investigador` | Investiga y devuelve un resumen con evidencia |
 
 ## Estructura

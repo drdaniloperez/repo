@@ -1,6 +1,6 @@
 ---
 name: diagnostico-medico
-description: Razonamiento diagnóstico y segunda opinión para Danilo sobre imágenes médicas (mamografía, radiografía, ecografía, TAC, RM) y casos clínicos. Úsala cuando pida "dame un razonamiento", "qué ves en estas imágenes", "diagnóstico diferencial", "qué BI-RADS/TI-RADS sería", "interpreta esta mamografía/radiografía/TAC" o comente un caso clínico para discutir (no para redactar un informe con su formato: eso es la skill `informe-medico`).
+description: Razonamiento diagnóstico y segunda opinión para Danilo sobre imágenes médicas (mamografía, radiografía, ecografía, TAC, RM) y casos clínicos, con énfasis en cirugía pediátrica y cirugía de adultos (abdomen agudo, patología quirúrgica neonatal, trauma, hernias, etc.). Úsala cuando pida "dame un razonamiento", "qué ves en estas imágenes", "diagnóstico diferencial", "qué BI-RADS/TI-RADS sería", "interpreta esta mamografía/radiografía/TAC/eco", "qué tiene este niño", "es quirúrgico?" o comente un caso clínico para discutir (no para redactar un informe con su formato: eso es la skill `informe-medico`).
 ---
 
 # Diagnóstico médico (razonamiento y segunda opinión)
@@ -22,6 +22,30 @@ respaldo**, en español, para discutir casos. No es un informe para entregar (pa
 4. **Clasificación** (BI-RADS, TI-RADS, O-RADS, LI-RADS, Bosniak, etc.) cuando aplique.
 5. **Qué falta / qué lo resolvería**: proyecciones adicionales, estudios previos, eco dirigido, laboratorio, biopsia.
 6. **Impresión orientativa** en 3–5 líneas.
+
+## Cirugía pediátrica y de adultos con imágenes (TC, Rx, eco)
+Danilo es cirujano pediatra: además del diagnóstico por imagen, razonar como cirujano.
+- **Integrar clínica + imagen**: edad (neonato, lactante, escolar, adolescente, adulto), tiempo de evolución, signos vitales,
+  examen físico y laboratorio si los da. Escalas cuando apliquen: **Alvarado / PAS (Pediatric Appendicitis Score)**,
+  AAST para trauma, Bosniak, Balthazar/CTSI (pancreatitis), Tokyo (colecistitis/colangitis), SFU/UTD (hidronefrosis), etc.
+- **Decir siempre si es quirúrgico, urgente o de manejo médico**, y qué conducta inmediata se sugiere (ayuno, sonda,
+  hidratación, antibiótico, interconsulta, estudio adicional), sin reemplazar el juicio de Danilo.
+- **Por modalidad**:
+  - **Rx**: abdomen (patrón de gas, niveles hidroaéreos, neumoperitoneo, doble burbuja, neumatosis, fecalito, asa centinela,
+    ausencia de gas distal), tórax (neumonía, neumotórax, derrame, cuerpo extraño, sonda/catéter), huesos (fractura, Salter-Harris).
+  - **Eco**: apéndice (diámetro > 6 mm, no compresible, grasa hiperecogénica, apendicolito), invaginación ("diana/pseudoriñón",
+    tamaño, flujo, líquido atrapado), estenosis hipertrófica de píloro (grosor ≥ 3–4 mm, longitud ≥ 15–17 mm), torsión testicular/
+    ovárica (doppler, signo del remolino), hernias, colecciones, vesícula y vías biliares, riñón (hidronefrosis), líquido libre (FAST).
+  - **TC**: apendicitis complicada/absceso, obstrucción (punto de transición, signo del remolino, asa cerrada, sufrimiento de pared),
+    perforación, pancreatitis, trauma (grados AAST de hígado/bazo/riñón, sangrado activo), masas (origen, extensión, vascularización).
+- **Patología quirúrgica pediátrica a tener presente**: apendicitis, invaginación, EHP, malrotación/vólvulo, enterocolitis
+  necrotizante, atresias, Hirschsprung, divertículo de Meckel, quiste de colédoco, atresia biliar, hernia inguinal/umbilical
+  incarcerada, torsión testicular/ovárica, hidrocele, criptorquidia, masas abdominales (Wilms, neuroblastoma, hepatoblastoma,
+  teratoma), cuerpo extraño (pila de botón, imanes), trauma.
+- **Adultos**: apendicitis, colecistitis/colangitis/coledocolitiasis, pancreatitis, obstrucción intestinal (bridas, hernia,
+  vólvulo, tumor), diverticulitis (Hinchey), isquemia mesentérica, perforación de víscera hueca, hernias complicadas, trauma, masas.
+- Señalar **signos de alarma** que no admiten espera (neumoperitoneo, sufrimiento de asa, torsión sin flujo, sangrado activo,
+  vólvulo, NEC con neumatosis portal) y recomendar valoración/conducta inmediata.
 
 ## Respaldo y honestidad
 - Cuando el caso lo amerite o Danilo lo pida, **buscar en la web** (atlas y guías: ACR, RSNA/Radiopaedia, IARC, StatPearls,
