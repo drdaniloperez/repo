@@ -282,6 +282,13 @@ si no lo tengo en la sesión.
   difuso leve de la ecogenicidad respecto a la corteza renal, con adecuada visualización de las paredes de los vasos portales y del
   diafragma". Sin recomendación (la pidió quitar); `Nota:` "paciente quien refiere dolor tipo cólico en flanco izquierdo."
   Con 7 imágenes: `--ancho-img 6.6` para que quepan todas en la pág. 2 (a 7.6 cm la 7.ª pasaba sola a una 3.ª página).
+- **Defecto aponeurótico umbilical con epiplón dentro de un eco abdominal** (aprobado 2026-12-05, San José, 16 años, dolor umbilical):
+  la pared va como `Nota:` **en los hallazgos, justo después de Intestino** (no como párrafo "Región umbilical:"): "se explora pared
+  abdominal con transductor lineal, en donde se evidencia defecto aponeurótico umbilical de [X] cm, doloroso a la exploración, el cual
+  contiene epiplón en su interior, con protrusión del mismo al aplicar maniobra de Valsalva." (foto L742 "DEFECTO APONEUROTICO
+  UMBILICAL"; "transductor recto" dictado = lineal). Conclusión `1) Microlitiasis renal bilateral.` `2) Defecto aponeurótico umbilical
+  de [X] cm con epiplón en su interior, doloroso.` (acortado para que quepa en una línea) + "Se sugiere valoración por cirugía
+  general." Microlitiasis sin medida en pantalla → sin medida en la conclusión.
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
