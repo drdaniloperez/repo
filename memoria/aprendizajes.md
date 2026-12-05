@@ -22,3 +22,9 @@
   Ya los envió una vez (Colina y San José, eco abdominal 2026) y funcionaron con `informe_desde_modelo.py`.
   Si algún día hace **privado** el repositorio, guardar un modelo por centro en
   `.claude/skills/informe-medico/formatos/modelos/` para no pedirlos más (pendiente de que él decida).
+- 2026-12-05: el equipo de la sesión se reemplazó y se perdieron el modelo .docx de Colina, el Excel con nombres y los logos
+  (estaban solo en la sesión). Solución sin modelo: si Danilo manda **un PDF** de un informe suyo, extraer firma/sello con
+  `pdfimages -png -f 1 -l 1` (imagen ~284×109 + máscara) y registros del texto, y armar con
+  `.claude/skills/informe-medico/scripts/informe_sin_modelo.py --centro colinas|san-jose --firma firma.png` (mismo diseño).
+  Sigue pendiente que decida hacer **privado** el repo para guardar modelos, logos y firma y no pedirlos más.
+
