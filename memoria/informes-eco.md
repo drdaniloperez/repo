@@ -266,6 +266,15 @@ si no lo tengo en la sesión.
   … Quiste 1: a x b cm, Quiste 2: c x d cm." → `1) Quistes tiroideos simples derechos de … cm y … cm.` + **Tirads 2** + `Nota:` "se
   sugiere eco tiroideo control en 1 año." **No poner "Volumen tiroideo total"** (lo pidió quitar): con medidas solo transversales
   (sin longitud craneocaudal) el volumen sale falsamente bajo → avisar a Danilo si pide volumen sin corte longitudinal.
+- **Partes blandas: granuloma postraumático retroclavicular** (aprobado 2026-12-05, Colina, adulta, L13-3Ns): "Región clavicular
+  izquierda: piel de eco patrón normal, TCS de ecogenicidad conservada, planos musculares de patrón fibrilar conservado. Se explora
+  región clavicular y supraclavicular… posterior a la clavícula, imagen ovalada de predominio hipoecogénico, de bordes definidos, con
+  borde periférico ecogénico que deja sombra acústica posterior y reforzamiento acústico posterior, de medidas [a] x [b] cm, levemente
+  dolorosa a la compresión, sin flujo al doppler, sin colecciones… cortical clavicular sin solución de continuidad, sugestiva de
+  granuloma postraumático." → `1) Granuloma postraumático retroclavicular izquierdo de [a] x [b] cm.` + `Nota:` antecedente traumático
+  y clínica + "Se sugiere tomografía computarizada con reconstrucción 3D o resonancia magnética de región clavicular izquierda y
+  valoración por especialista en miembro superior." (Danilo prefiere TC 3D/RM a rayos X aquí; diferencial que él maneja: miositis
+  osificante vs granuloma; siempre preguntar doppler por la cercanía del paquete subclavio.)
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
