@@ -71,17 +71,18 @@ def crear(datos, salida):
         hoja_clinica(wb, hoja, [r for r in datos if r["centro"] == centro], primera=(k == 0))
     rs = wb.create_sheet("Resumen")
     rs.column_dimensions["A"].width = 32
-    for c in "BCD":
-        rs.column_dimensions[c].width = 16
     hojas = list(HOJAS.values())
+    for c in range(2, len(hojas) + 3):
+        rs.column_dimensions[chr(64 + c)].width = 16
+    estudios = ESTUDIOS + sorted({r["estudio"] for r in datos} - set(ESTUDIOS))
     for c, t in enumerate(["Tipo de estudio"] + hojas + ["Total"], 1):
         celda(rs, 1, c, t, h="center", font={"bold": True, "color": "FFFFFF"}).fill = AZUL
-    for f, e in enumerate(ESTUDIOS, 2):
+    for f, e in enumerate(estudios, 2):
         celda(rs, f, 1, e)
         for c, h in enumerate(hojas, 2):
             celda(rs, f, c, f"=COUNTIF('{h}'!$C$2:$C${MAXR},\"{e}\")", h="center")
-        celda(rs, f, len(hojas) + 2, f"=SUM(B{f}:C{f})", h="center")
-    f = len(ESTUDIOS) + 2
+        celda(rs, f, len(hojas) + 2, f"=SUM(B{f}:{chr(64 + len(hojas) + 1)}{f})", h="center")
+    f = len(estudios) + 2
     celda(rs, f, 1, "Total de informes", font={"bold": True})
     for c in range(2, len(hojas) + 3):
         col = chr(64 + c)
