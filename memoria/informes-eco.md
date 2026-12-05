@@ -289,6 +289,9 @@ si no lo tengo en la sesión.
   UMBILICAL"; "transductor recto" dictado = lineal). Conclusión `1) Microlitiasis renal bilateral.` `2) Defecto aponeurótico umbilical
   de [X] cm con epiplón en su interior, doloroso.` (acortado para que quepa en una línea) + "Se sugiere valoración por cirugía
   general." Microlitiasis sin medida en pantalla → sin medida en la conclusión.
+- **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
+  ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
+  volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
