@@ -289,6 +289,14 @@ si no lo tengo en la sesión.
   UMBILICAL"; "transductor recto" dictado = lineal). Conclusión `1) Microlitiasis renal bilateral.` `2) Defecto aponeurótico umbilical
   de [X] cm con epiplón en su interior, doloroso.` (acortado para que quepa en una línea) + "Se sugiere valoración por cirugía
   general." Microlitiasis sin medida en pantalla → sin medida en la conclusión.
+- **Abdominal pediátrico con litiasis, colitis parasitaria y hernias con criptorquidia** (aprobado 2026-12-05, San José, 11 años):
+  riñones "con presencia de litiasis… con dilatación leve de cálices renales"; varios litos en un riñón → "múltiples litiasis en seno
+  renal, la de mayor tamaño de [X] cm" (medida de pantalla). Intestino con colitis moderada "de probable origen parasitario". Pared como
+  `Nota:` tras Vejiga: "se explora pared abdominal y regiones inguinales con transductor lineal, evidenciando hernia umbilical y hernia
+  inguinal bilateral asociada a criptorquidia bilateral, con testículos no visibles en bolsas escrotales, presumiblemente en cavidad
+  abdominal, por lo cual se sugiere resonancia magnética y valoración por cirugía pediátrica oportuna." Conclusión de 4 puntos, el 4.º
+  `Hernia umbilical e inguinal bilateral con criptorquidia bilateral.` Sin fotos de H y P → medidas normales para 11 años (lo pidió).
+  Texto largo: `informe_sin_modelo.py --compacto` (2 pt tras hallazgos, margen inferior 0.8 cm, sello 4.5 cm) → firma y RIF en pág. 1.
 - **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
   ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
   volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".
