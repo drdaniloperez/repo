@@ -69,6 +69,8 @@ def main():
     ap.add_argument("--datos", required=True); ap.add_argument("--centro", required=True)
     ap.add_argument("--firma"); ap.add_argument("--salida", required=True)
     ap.add_argument("--ancho-img", type=float, default=7.6)
+    ap.add_argument("--compacto", action="store_true",
+                    help="texto largo: 2 pt tras cada hallazgo, margen inferior 0.8 cm y sello al 85 %% para que firma y RIF quepan en la pág. 1")
     a = ap.parse_args()
     d = json.loads(Path(a.datos).read_text(encoding="utf-8"))
     info = json.loads((LOGOS / "logos.json").read_text(encoding="utf-8"))[a.centro]
@@ -78,7 +80,7 @@ def main():
     st.element.rPr.rFonts.set(qn("w:eastAsia"), "Calibri")
     s = doc.sections[0]
     s.page_width, s.page_height = Cm(21.59), Cm(27.94)
-    s.top_margin, s.bottom_margin, s.left_margin, s.right_margin = Cm(0.6), Cm(1.2), Cm(2.54), Cm(2.54)
+    s.top_margin, s.bottom_margin, s.left_margin, s.right_margin = Cm(0.6), Cm(0.8 if a.compacto else 1.2), Cm(2.54), Cm(2.54)
 
     p = doc.add_paragraph(); fmt(p, alin=WD_ALIGN_PARAGRAPH.LEFT, sangria=-0.6)
     p.add_run().add_picture(str(LOGOS / info["archivo"]), height=Cm(2.5))
@@ -92,7 +94,7 @@ def main():
 
     p = doc.add_paragraph(); fmt(p, antes=2, despues=6, alin=WD_ALIGN_PARAGRAPH.JUSTIFY); runs(p, d["introduccion"])
     for rot, txt in d["hallazgos"]:
-        p = doc.add_paragraph(); fmt(p, despues=6, alin=WD_ALIGN_PARAGRAPH.JUSTIFY)
+        p = doc.add_paragraph(); fmt(p, despues=2 if a.compacto else 6, alin=WD_ALIGN_PARAGRAPH.JUSTIFY)
         r = p.add_run(rot); r.bold = True; runs(p, txt)
     for k, c in enumerate(d["conclusion"], 1):
         p = doc.add_paragraph(); fmt(p, antes=4 if k == 1 else 0, sangria=2.54, francesa=2.54)
@@ -104,7 +106,7 @@ def main():
         p = doc.add_paragraph(); fmt(p, sangria=1.27 if not x.startswith("**") else 0); runs(p, x)
     if a.firma:
         p = doc.add_paragraph(); fmt(p, antes=6, alin=WD_ALIGN_PARAGRAPH.CENTER)
-        p.add_run().add_picture(a.firma, width=Cm(5.3))
+        p.add_run().add_picture(a.firma, width=Cm(4.5 if a.compacto else 5.3))
     for x in d.get("firma_lineas", ["Dr. Danilo Pérez T.", "CIRUJANO PEDIATRA-ECOGRAFISTA"]):
         p = doc.add_paragraph(); fmt(p, alin=WD_ALIGN_PARAGRAPH.CENTER); runs(p, x, True)
 
