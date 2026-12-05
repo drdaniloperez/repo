@@ -19,6 +19,14 @@ Nunca guardar aquí datos de pacientes (el repo es público).
   grises, conserva rótulos amarillos/verdes y barras del equipo, reduce ruido, CLAHE y enfoque; guarda PNG) y usar `hq/*.png`.
   Si las fotos se ven bien y se leen, dejarlas como están (no mejorar por defecto).
 
+## Un solo formato para todos los centros (Danilo, 2026-12-05)
+- Los informes ecográficos de **Clínicas Colina, Policlínica San José, PDVSA (Hospital Jesús Farías) y Unidad Médica Pediátrica M.A**
+  llevan **el mismo formato**; solo cambian el **logo** y **dónde se realizó**. No cambiar el formato salvo que él lo pida.
+  Referencia de diseño: su PDF de Colina (eco abdominal con énfasis renal, 27/11/2026) → logo arriba a la izquierda, título centrado
+  en negrita, tabla Px | Ci | Edad | Fecha, introducción, hallazgos con rótulo en negrita, "Conclusión:" con ítems numerados, firma
+  y sello centrados, bloque de firma (nombre, CIRUJANO PEDIATRA-ECOGRAFISTA, MPPS/CMA, RIF) e imágenes en 2 columnas.
+  Sin el .docx del centro: `scripts/informe_sin_modelo.py --centro <colinas|san-jose|pdvsa|…>` con la firma extraída de un PDF suyo.
+
 ## Negritas (Danilo, 2026-12-01 — "guarda esa característica para el futuro")
 - En TODOS los informes ecográficos: **negrita SOLO en los rótulos de los órganos** ("Hígado:", "Vesícula Biliar:", "Páncreas:",
   "Riñón Derecho:", "Riñón Izquierdo:", "Bazo:", "Intestino:", "Vejiga:", "Vías biliares:", "Región …:", etc.) **y en "Conclusión:"**.
