@@ -275,6 +275,13 @@ si no lo tengo en la sesión.
   y clínica + "Se sugiere tomografía computarizada con reconstrucción 3D o resonancia magnética de región clavicular izquierda y
   valoración por especialista en miembro superior." (Danilo prefiere TC 3D/RM a rayos X aquí; diferencial que él maneja: miositis
   osificante vs granuloma; siempre preguntar doppler por la cercanía del paquete subclavio.)
+- **Abdominal de adulto con quiste renal y cólico** (aprobado 2026-12-05, San José, 74 años): riñón izquierdo con lito, dilatación
+  pielocalicial leve y "imagen quística de forma redondeada, contenido anecoico, paredes finas y bordes bien definidos, con
+  reforzamiento acústico posterior, de medidas [a] x [b] cm, sugestiva de quiste renal simple" (foto rotulada "QUISTE") →
+  `Quiste renal simple izquierdo de [a] x [b] cm.` como punto aparte de la conclusión. Hígado graso grado I descrito como "aumento
+  difuso leve de la ecogenicidad respecto a la corteza renal, con adecuada visualización de las paredes de los vasos portales y del
+  diafragma". Sin recomendación (la pidió quitar); `Nota:` "paciente quien refiere dolor tipo cólico en flanco izquierdo."
+  Con 7 imágenes: `--ancho-img 6.6` para que quepan todas en la pág. 2 (a 7.6 cm la 7.ª pasaba sola a una 3.ª página).
 - **Coherencia del párrafo Intestino** (Danilo, 2026-11-14): si hay una masa o imagen quística abdominal, NO escribir
   "ni otras masas ocupantes de espacio patológicas"; poner "con presencia de imagen tipo quística en [región] de probable
   origen [X] ya descrita". Revisar siempre que las frases normales de plantilla no contradigan los hallazgos.
