@@ -297,6 +297,16 @@ si no lo tengo en la sesión.
   abdominal, por lo cual se sugiere resonancia magnética y valoración por cirugía pediátrica oportuna." Conclusión de 4 puntos, el 4.º
   `Hernia umbilical e inguinal bilateral con criptorquidia bilateral.` Sin fotos de H y P → medidas normales para 11 años (lo pidió).
   Texto largo: `informe_sin_modelo.py --compacto` (2 pt tras hallazgos, margen inferior 0.8 cm, sello 4.5 cm) → firma y RIF en pág. 1.
+- **Partes blandas: plastrón adenomegálico cervical con miositis en lactante** (aprobado 2026-12-07, San José, 9 meses, L742):
+  "Región laterocervical izquierda: piel de eco patrón normal, TCS con aumento difuso de su ecogenicidad por edema perilesional, donde
+  se evidencia conglomerado de múltiples ganglios linfáticos de forma ovalada, hipoecogénicos, de bordes definidos, con hilio graso
+  parcialmente conservado, que conforman un plastrón adenomegálico, el de mayor tamaño de [a x b] cm, otros de …, con edema perilesional.
+  Musculatura adyacente engrosada e hipoecogénica, con pérdida parcial de su patrón fibrilar, sugestiva de miositis local. Al doppler
+  color se evidencia congestión vascular perilesional. Sin colecciones líquidas perilesionales ni intramusculares…" + párrafos de
+  región cervical posterior y derecha (contralateral normal). Conclusión `1) Plastrón adenomegálico laterocervical izquierdo con
+  múltiples ganglios.` `2) Edema perilesional y miositis local.` + "Se sugiere valoración pediátrica con antibioticoterapia y
+  paraclínicos complementarios (perfil TORCH)." + `Nota:` "paciente presenta movilidad limitada en región cervical." Preguntar doppler,
+  colecciones e hilio si no los dicta. 4 fotos: salto de página antes de la tabla de imágenes para separarlas de la firma.
 - **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
   ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
   volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".
