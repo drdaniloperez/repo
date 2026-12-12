@@ -322,6 +322,17 @@ si no lo tengo en la sesión.
   interasa.` + "Se sugiere valoración por medicina interna y tratamiento sintomático." + "Se sugiere eco prostático oportuno." (hombre
   sin foto de próstata: sin párrafo de próstata) + `Nota:` motivo y antecedentes. **Vejiga que él da por normal** aunque en pantalla
   esté poco llena: "plenificada, de forma conservada, de medidas, paredes y contornos normales…" sin medidas.
+- **Paciente geriátrica en UCI: colelitiasis con pared calcificada, litiasis renal con ITU y colitis** (aprobado 2026-12-12, San José,
+  95 años, 10 fotos): Vesícula "distendida…, de paredes engrosadas y calcificadas, con presencia de múltiples imágenes ecogénicas… que
+  dejan sombra acústica posterior, compatibles con litos, los de mayor tamaño de [X] y [Y] cm" (**no** poner "vesícula en porcelana").
+  Riñones con lito + "con edema perirrenal y congestión vascular local" (+ "con dilatación pielocalicial moderada" del lado afectado).
+  Intestino "…edema de asas colónicas moderado, con edema interasa sugestivo de colitis…, aorta y vasos abdominales semicalcificados,
+  acorde a la edad de la paciente" (la aorta **solo en la descripción, no en la conclusión**). Vejiga con sonda: "**no plenificada**,
+  de contornos regulares, de paredes engrosadas de [X] cm de grosor, con globo de sonda vesical en su interior." Conclusión `1) Litiasis
+  vesicular múltiple (lito mayor X cm) con paredes engrosadas y calcificadas.` `2) Litiasis renal bilateral, RD…, RI….` `3) Dilatación
+  pielocalicial moderada izquierda.` `4) Edema perirrenal bilateral y congestión vascular local sugestivos de ITU.` `5) Edema interasa
+  sugestivo de colitis moderada.` + `Nota:` "paciente hospitalizada en unidad de cuidados intensivos." Sin recomendación.
+  10 imágenes: `--ancho-img 5.6 --compacto` → texto en pág. 1 e imágenes todas en pág. 2. ("subjetivo" dictado = sugestivo.)
 - **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
   ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
   volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".
