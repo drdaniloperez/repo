@@ -307,6 +307,14 @@ si no lo tengo en la sesión.
   múltiples ganglios.` `2) Edema perilesional y miositis local.` + "Se sugiere valoración pediátrica con antibioticoterapia y
   paraclínicos complementarios (perfil TORCH)." + `Nota:` "paciente presenta movilidad limitada en región cervical." Preguntar doppler,
   colecciones e hilio si no los dicta. 4 fotos: salto de página antes de la tabla de imágenes para separarlas de la firma.
+- **Abdominal de adulto con litiasis renal y colitis, dolor en flanco** (aprobado 2026-12-12, San José, 56 años): riñón con varios litos
+  → "múltiples litiasis en seno renal con sombra acústica posterior, la de mayor tamaño de [X] cm, con dilatación pielocalicial leve";
+  Intestino "peristaltismo aumentado, con presencia de abundantes gases…, con engrosamiento de pared y edema de asas colónicas moderado,
+  con edema interasa, sugestivo de colitis, sin evidencia de líquido libre…". Conclusión `1) Litiasis renal bilateral a predominio
+  izquierdo, RD: [X] cm, RI: [Y] cm.` `2) Dilatación pielocalicial leve izquierda.` `3) Colitis moderada con abundantes gases y edema
+  interasa.` + "Se sugiere valoración por medicina interna y tratamiento sintomático." + "Se sugiere eco prostático oportuno." (hombre
+  sin foto de próstata: sin párrafo de próstata) + `Nota:` motivo y antecedentes. **Vejiga que él da por normal** aunque en pantalla
+  esté poco llena: "plenificada, de forma conservada, de medidas, paredes y contornos normales…" sin medidas.
 - **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
   ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
   volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".
