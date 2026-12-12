@@ -153,6 +153,13 @@ si no lo tengo en la sesión.
   → `Hepatomegalia leve.` (antes "grado I"; ver regla siguiente) Bazo: "de forma y tamaño normal… de contornos regulares, parénquima homogéneo de ecogenicidad
   conservada… sin líquido periesplénico." Diarrea: Intestino "con presencia de gases y heces semilíquidas en lumen intestinal".
   `Nota:` "se sugiere valoración por pediatría." (Hepatomegalia/esplenomegalia: comprobar con LD/bazo de la foto.)
+- **Dengue con hepatoesplenomegalia y microlitiasis** (aprobado 2026-12-12, San José, 16 años): hígado con la plantilla de dengue
+  (LD 16.5 cm) → Danilo sostuvo `Hepatomegalia moderada.` por clínica aunque por medida sería leve (se le avisó: su decisión manda).
+  Bazo 12.2 cm (dos tramos sumados) → "de forma conservada, de tamaño ligeramente aumentado para la edad… sin líquido periesplénico"
+  → `Esplenomegalia leve.` Conclusión `1) Hepatomegalia moderada.` `2) Esplenomegalia leve.` `3) Microlitiasis renal bilateral, RD: [X]
+  cm, RI: [Y] cm.` + "Se sugiere valoración por medicina interna oportuna." + `Nota:` "paciente con diagnóstico de dengue, con descenso
+  de plaquetas característico de la enfermedad." Sin foto de vejiga → sin párrafo. Bazo ≥ 12 cm en adolescente: preguntar si es
+  esplenomegalia.
 - **Clasificación de la hepatomegalia** (Danilo pidió verificarlo, 2026-11-29): en ecografía **no existe una clasificación
   estandarizada por "grados" para la hepatomegalia**; los grados I–III son de la **esteatosis** (hígado graso). Se escribe
   `Hepatomegalia leve / moderada / severa` (o solo "Hepatomegalia" con la medida). Criterio en adultos y adolescentes con talla
