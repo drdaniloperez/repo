@@ -92,6 +92,15 @@ si no lo tengo en la sesión.
   Normal (aprobado 2026-11-21, San José): plantilla corta de `formatos/eco-mamario.md` + `1) Estudio ecográfico sin hallazgos
   patológicos.` + **Birads 1** (negrita). Con solo 2 fotos (MAMA DER / MAMA IZQ de 4 cuadrantes) todo cabe en 1 página:
   **imágenes más grandes (9 cm) y separadas de la firma** → `scripts/agrandar_imagenes.py "<docx>" 9.0`.
+- **Eco mamario de varón con lipoma en pezón** (aprobado 2026-12-14, San José, 57 años, L742/Breast): fotos "PECTORAL DER" y
+  "PECTORAL IZQ" (4 cuadrantes) + "PEZON IZQ HORA 12" con 3 calipers (mm → cm, 3 ejes). Mamas con "tejido glandular mamario escaso
+  acorde a sexo y edad"; lesión: "A nivel del complejo areola pezón, en hora 12, se evidencia lesión de forma ovalada, hiperecogénica,
+  de bordes poco definidos, de medidas a x b x c cm, sugestiva de lipoma." → `1) Lesión tipo lipoma en pezón izquierdo hora 12 de …
+  cm.` `2) Sin ganglios patológicos en axila ipsilateral.` + **Birads 2** + UNA sola `Nota:` "paciente oncológico de 1 año de data,
+  con diagnóstico de liposarcoma en glúteo, quien acude por presentar aumento de volumen en pezón izquierdo, por lo que se sugiere
+  control ecográfico en 3 meses." (quiere antecedente, motivo y control juntos en una nota, no en notas separadas).
+  **Imágenes:** la de la lesión sola y centrada (8.5 cm) en la pág. 1 bajo la firma; las 2 panorámicas juntas en la pág. 2
+  (salto de página tras la imagen de la lesión).
 - **Varios estudios del mismo paciente** (renal + vesical + prostático): un informe y un PDF por estudio, cada uno con sus
   fotos. Prostático: medidas y volumen tomados del cálculo del equipo ("Vol 70.94 cm³" → 70.9), IPP de otra foto; grado III
   si > 60 cm³. Renal con edema: "con edema perirenal leve" en cada riñón ("perineal" dictado = perirrenal).
