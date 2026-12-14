@@ -122,6 +122,13 @@ si no lo tengo en la sesión.
   vejiga "de paredes ligeramente engrosadas de 0.3 cm" (pared ~3 mm). Conclusión `1) Microlitiasis renal bilateral.`
   `2) Edema perirenal bilateral.` `3) Vejiga de paredes ligeramente engrosadas.` y debajo, en UNA línea:
   "Hallazgos sugestivos de ITU alta, se sugiere valoración pediátrica."
+- **ITU en lactante de 2 meses, abdominal con énfasis renal** (aprobado 2026-12-14, San José, Ci "menor", 10 fotos): órganos "acorde a la
+  edad" con medidas de pantalla (H 6.7/3.1, riñones ≈ 5 × 2.5–3 cm, bazo 5.5 cm en dos tramos); cada riñón con la descripción de énfasis
+  renal + "sin presencia de litiasis ni Pielocalectasia… con edema perirrenal y congestión vascular local leve"; Intestino con "edema de
+  asas colónicas leve sugestivo de colitis"; Vejiga "de paredes semi engrosadas" (sin medida de pared). Conclusión `1) Edema perirrenal
+  bilateral con congestión vascular local leve sugestivo de ITU.` `2) Vejiga de paredes semi engrosadas.` `3) Colitis leve.` +
+  **"Resto de estructuras dentro de límites normales."** (lo pidió **aunque haya varios hallazgos**: preguntarle en cada informe) +
+  "Se sugiere valoración pediátrica con tratamiento oportuno." Si falta la foto del hígado, pedirla (la mandó después).
 - **Tubulopatía renal pediátrica** (aprobado 2026-11-21, San José, niño de 10 años): en cada riñón "con microlitiasis, con
   Pielocalectasia leve"; conclusión `1) Microlitiasis renal bilateral.` `2) Dilatación pielocalicial leve bilateral sugestiva de
   tubulopatía renal.` + "Resto de estructuras dentro de límites normales." + "Se sugiere valoración por nefrología pediátrica
