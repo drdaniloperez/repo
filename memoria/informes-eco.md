@@ -309,6 +309,15 @@ si no lo tengo en la sesión.
   y clínica + "Se sugiere tomografía computarizada con reconstrucción 3D o resonancia magnética de región clavicular izquierda y
   valoración por especialista en miembro superior." (Danilo prefiere TC 3D/RM a rayos X aquí; diferencial que él maneja: miositis
   osificante vs granuloma; siempre preguntar doppler por la cercanía del paquete subclavio.)
+- **Partes blandas: granulomas por sutura tras toracotomía en niño** (aprobado 2026-12-15, San José, 8 años, Ci "menor", L742):
+  "Región intercostal derecha: piel con cicatriz quirúrgica de toracotomía anterior, planos musculares de patrón fibrilar conservado.
+  A nivel del 5to espacio intercostal derecho, en ambos extremos de la incisión, en tejido celular subcutáneo, en relación con el
+  material de sutura intercostal, se evidencian 2 imágenes ecomixtas, con centro ecogénico correspondiente al nudo de sutura, rodeado
+  de halo hipoecogénico de tejido de granulación, de bordes poco definidos, de medidas [a x b] cm y [c x d] cm, no dolorosas…, sin flujo
+  al doppler, sugestivas de granulomas por sutura, sin colecciones líquidas perilesionales ni signos inflamatorios…" → conclusión
+  dictada `1) Granuloma intercostal a extremos de incisión producto de sutura anterior.` + `Nota:` "paciente en postoperatorio tardío
+  de toracotomía abierta derecha con sutura intercostal. Se sugiere ingesta de vitamina C y proteínas." Lesiones milimétricas: medidas
+  con 2 decimales. 3 fotos: `--ancho-img 5.8`, la 3.ª centrada debajo (se quita la última fila de la tabla) → todo en 1 página.
 - **Abdominal de adulto con quiste renal y cólico** (aprobado 2026-12-05, San José, 74 años): riñón izquierdo con lito, dilatación
   pielocalicial leve y "imagen quística de forma redondeada, contenido anecoico, paredes finas y bordes bien definidos, con
   reforzamiento acústico posterior, de medidas [a] x [b] cm, sugestiva de quiste renal simple" (foto rotulada "QUISTE") →
