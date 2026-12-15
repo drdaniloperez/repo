@@ -138,6 +138,17 @@ si no lo tengo en la sesión.
   bilateral con congestión vascular local leve sugestivo de ITU.` `2) Vejiga de paredes semi engrosadas.` `3) Colitis leve.` +
   **"Resto de estructuras dentro de límites normales."** (lo pidió **aunque haya varios hallazgos**: preguntarle en cada informe) +
   "Se sugiere valoración pediátrica con tratamiento oportuno." Si falta la foto del hígado, pedirla (la mandó después).
+- **Eco renal de adulta con pielonefritis, quistes simples y litiasis** (aprobado 2026-12-15, San José, 76 años, hospitalizada por ITU):
+  pidió describir ambos riñones "como pielonefritis": "parénquima heterogéneo con áreas hipoecogénicas mal definidas y pérdida parcial
+  de la diferenciación córtico-medular, con engrosamiento de la pared de la pelvis renal … con edema perirrenal y congestión vascular
+  local. Al eco doppler se evidencian escasas áreas de bajo flujo." (riñón de 12.1 × 5.3, AP 5.7 cm → "de tamaño aumentado, de aspecto
+  globuloso"). Quistes: "Se evidencian 2 imágenes quísticas de forma redondeada, contenido anecoico, paredes finas y bordes bien
+  definidos, con reforzamiento acústico posterior, sugestivas de quistes renales simples, Quiste 1: … Quiste 2: …". Conclusión
+  `1) Quistes renales simples derechos Bosniak I de [a x b] cm y [c x d] cm.` `2) Litiasis renal bilateral, RD…, RI….` `3) Edema
+  perirrenal bilateral sugestivo de infección del tracto urinario.` + UNA `Nota:` "paciente hospitalizada por infección del tracto
+  urinario, se sugiere valoración por medicina interna y tratamiento oportuno." Sin foto de vejiga → sin párrafo.
+  **Bosniak** (él dice "Wozniak"): versión 2019 (Silverman, Radiology 2019), definida para TC/RM con contraste; en eco, quiste simple
+  ≈ Bosniak I (él lo quiere escrito en la conclusión). Con septos gruesos, calcificaciones o sólido → no clasificar en eco, sugerir TC/RM.
 - **Tubulopatía renal pediátrica** (aprobado 2026-11-21, San José, niño de 10 años): en cada riñón "con microlitiasis, con
   Pielocalectasia leve"; conclusión `1) Microlitiasis renal bilateral.` `2) Dilatación pielocalicial leve bilateral sugestiva de
   tubulopatía renal.` + "Resto de estructuras dentro de límites normales." + "Se sugiere valoración por nefrología pediátrica
