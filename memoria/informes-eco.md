@@ -149,6 +149,14 @@ si no lo tengo en la sesión.
   urinario, se sugiere valoración por medicina interna y tratamiento oportuno." Sin foto de vejiga → sin párrafo.
   **Bosniak** (él dice "Wozniak"): versión 2019 (Silverman, Radiology 2019), definida para TC/RM con contraste; en eco, quiste simple
   ≈ Bosniak I (él lo quiere escrito en la conclusión). Con septos gruesos, calcificaciones o sólido → no clasificar en eco, sugerir TC/RM.
+- **Eco renal y vesical de adulta con ITU, litiasis y vejiga de gran capacidad** (aprobado 2026-12-16, San José, 78 años): riñones y
+  vejiga en el MISMO informe, título "INFORME ECOGRÁFICO RENAL Y VESICAL". Cada riñón con la descripción de pielonefritis (sin doppler si
+  no lo dicta) + litiasis + edema perirrenal y congestión vascular local. Vejiga "plenificada, distendida, de gran capacidad…, de
+  paredes engrosadas de [X] cm de grosor, con presencia de detritos ecogénicos en suspensión…, de medidas…, con volumen de [V] cc"
+  (V de pantalla). Conclusión `1) Litiasis renal bilateral, RI: [Y] cm.` (lito sin medida en pantalla → se omite ese lado)
+  `2) Edema perirrenal bilateral con áreas hipoecogénicas renales sugestivo de ITU.` `3) Vejiga de paredes engrosadas con detritos en
+  su interior.` + `Nota:` "paciente con infección del tracto urinario, quien al momento del estudio presenta aumento de volumen en zona
+  pélvica que corresponde a vejiga de gran capacidad (590 cc aprox.)." Sin recomendación. Aprobó sin responder dudas → dejar defaults.
 - **Tubulopatía renal pediátrica** (aprobado 2026-11-21, San José, niño de 10 años): en cada riñón "con microlitiasis, con
   Pielocalectasia leve"; conclusión `1) Microlitiasis renal bilateral.` `2) Dilatación pielocalicial leve bilateral sugestiva de
   tubulopatía renal.` + "Resto de estructuras dentro de límites normales." + "Se sugiere valoración por nefrología pediátrica
