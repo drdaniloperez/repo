@@ -157,6 +157,14 @@ si no lo tengo en la sesión.
   `2) Edema perirrenal bilateral con áreas hipoecogénicas renales sugestivo de ITU.` `3) Vejiga de paredes engrosadas con detritos en
   su interior.` + `Nota:` "paciente con infección del tracto urinario, quien al momento del estudio presenta aumento de volumen en zona
   pélvica que corresponde a vejiga de gran capacidad (590 cc aprox.)." Sin recomendación. Aprobó sin responder dudas → dejar defaults.
+- **Gastroenteritis/colitis pediátrica con esteatosis leve y microlitiasis** (aprobado 2026-12-16, San José, 12 años): hígado con la
+  descripción de esteatosis leve ("aumento difuso leve de la ecogenicidad respecto a la corteza renal…"); cada riñón "con presencia de
+  microlitiasis de [X] cm en seno renal" (medida dictada manda sobre la de pantalla); Intestino "peristaltismo aumentado, con abundantes
+  gases y heces semilíquidas intraluminales… con edema interasa moderado sugestivo de colitis". Conclusión `1) Esteatosis hepática leve.`
+  `2) Microlitiasis renal bilateral, RD: [X] cm, RI: [Y] cm.` `3) Edema interasa moderado sugestivo de colitis con heces intraluminales
+  semilíquidas y abundante gas.` (pidió unir en un punto aunque ocupe 2 líneas → sangría francesa para alinear la 2.ª línea con el
+  texto). `Nota:` "se sugiere valoración pediátrica, paraclínicos y tratamiento oportuno." **No poner que está hospitalizado** ni el
+  motivo si solo pide la sugerencia. 8 fotos: `--ancho-img 6.6 --compacto`.
 - **Tubulopatía renal pediátrica** (aprobado 2026-11-21, San José, niño de 10 años): en cada riñón "con microlitiasis, con
   Pielocalectasia leve"; conclusión `1) Microlitiasis renal bilateral.` `2) Dilatación pielocalicial leve bilateral sugestiva de
   tubulopatía renal.` + "Resto de estructuras dentro de límites normales." + "Se sugiere valoración por nefrología pediátrica
