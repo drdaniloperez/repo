@@ -7,8 +7,8 @@ negrita, tabla Px | Ci | Edad | Fecha, introducción, hallazgos con rótulo en n
 ítems numerados, líneas tras la conclusión ("**Nota:** …" admitido), imagen de firma/sello centrada, bloque de
 firma compacto centrado y las imágenes del eco en 2 columnas (mismo tamaño, relleno oscuro, sin estirar).
 
-La FIRMA/SELLO y los registros (MPPS/CMA/RIF) NO están en el repo (es público): se pasan desde la sesión
-(--firma imagen.png; "firma_lineas" en datos.json). Se pueden extraer de un PDF de un informe suyo:
+La FIRMA/SELLO y los registros (MPPS/CMA/RIF) están en formatos/firma/ (guardados 2026-12-18 a pedido de Danilo) y se
+usan por defecto; --firma otra.png la reemplaza, --sin-firma la omite. Se pueden extraer de un PDF de un informe suyo:
   pdfimages -png -f 1 -l 1 informe.pdf img   → la imagen ~284x109 (+ su máscara) es la firma/sello.
 
 Uso: python3 informe_sin_modelo.py --datos datos.json --centro colinas --firma firma.png --salida "<informe>.docx"
@@ -27,6 +27,7 @@ from docx.oxml.ns import qn
 from docx.shared import Cm, Pt
 
 LOGOS = Path(__file__).resolve().parent.parent / "formatos" / "logos"
+FIRMA = Path(__file__).resolve().parent.parent / "formatos" / "firma"  # firma-sello.png + firma.json (guardadas 2026-12-18)
 
 
 def fmt(p, antes=0, despues=0, alin=None, sangria=None, francesa=None):
@@ -67,7 +68,7 @@ def igualar(rutas, salida):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--datos", required=True); ap.add_argument("--centro", required=True)
-    ap.add_argument("--firma"); ap.add_argument("--salida", required=True)
+    ap.add_argument("--firma", help="por defecto formatos/firma/firma-sello.png"); ap.add_argument("--sin-firma", action="store_true"); ap.add_argument("--salida", required=True)
     ap.add_argument("--ancho-img", type=float, default=7.6)
     ap.add_argument("--compacto", action="store_true",
                     help="texto largo: 2 pt tras cada hallazgo, margen inferior 0.8 cm y sello al 85 %% para que firma y RIF quepan en la pág. 1")
@@ -104,10 +105,13 @@ def main():
         p.add_run(f"\t{k}) "); runs(p, c)
     for x in d.get("despues_conclusion", []):
         p = doc.add_paragraph(); fmt(p, sangria=1.27 if not x.startswith("**") else 0); runs(p, x)
+    fj = json.loads((FIRMA / "firma.json").read_text()) if (FIRMA / "firma.json").exists() else {}
+    if not a.firma and not a.sin_firma and fj:
+        a.firma = str(FIRMA / fj["imagen"])
     if a.firma:
         p = doc.add_paragraph(); fmt(p, antes=6, alin=WD_ALIGN_PARAGRAPH.CENTER)
         p.add_run().add_picture(a.firma, width=Cm(4.5 if a.compacto else 5.3))
-    for x in d.get("firma_lineas", ["Dr. Danilo Pérez T.", "CIRUJANO PEDIATRA-ECOGRAFISTA"]):
+    for x in d.get("firma_lineas", fj.get("firma_lineas", ["Dr. Danilo Pérez T.", "CIRUJANO PEDIATRA-ECOGRAFISTA"])):
         p = doc.add_paragraph(); fmt(p, alin=WD_ALIGN_PARAGRAPH.CENTER); runs(p, x, True)
 
     imgs = d.get("imagenes", [])

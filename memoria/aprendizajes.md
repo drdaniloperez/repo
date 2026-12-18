@@ -2,8 +2,11 @@
 
 <!-- La skill `recordar` añade entradas aquí con fecha. Formato: - AAAA-MM-DD: hecho -->
 
-- El repositorio del cerebro (drdaniloperez/repo) es **público**: nunca subir datos de pacientes,
-  informes reales, la firma ni el sello de Danilo. Solo plantillas/formatos anonimizados.
+- El repositorio del cerebro (drdaniloperez/repo) es **público**: nunca subir datos de pacientes ni informes reales.
+  Solo plantillas/formatos anonimizados.
+- 2026-12-18: **firma y sello GUARDADOS** en `.claude/skills/informe-medico/formatos/firma/` (`firma-sello.png` + `firma.json`
+  con MPPS:146242 CMA: 9251 y RIF). Danilo lo pidió dos veces tras avisarle que el repo es público. `informe_sin_modelo.py`
+  los pone solo: **ya no pedirle un PDF para la firma**. Siguen pendientes los logos DP y Unidad M.A (pedírselos si hacen falta).
 - 2026-11-05: Danilo hace ecografías en el Centro de Especialidades Médicas Colina, la Policlínica San José
   y el Hospital Jesús Farías de PDVSA (allí pocos ecos). Del Hospital Luis Razetti ya está el logo, pero aún no hay informes de ejemplo
   (membretes en `.claude/skills/informe-medico/formatos/centros.md`).

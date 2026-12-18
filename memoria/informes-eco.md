@@ -47,7 +47,8 @@ Nunca guardar aquí datos de pacientes (el repo es público).
 ## Bloque de firma (pedido por Danilo el 2026-11-08)
 - "Dr. Danilo Pérez T." / "CIRUJANO PEDIATRA-ECOGRAFISTA" **pegadito**: interlineado sencillo, espacio
   antes/después 0, centrado, para que no ocupe espacio. Si no hay imagen de firma/sello ni MPPS/CMA/RIF, solo esas dos líneas.
-- La imagen de firma y sello va justo después de la conclusión (la tomará de un eco suyo que enviará).
+- La imagen de firma y sello va justo después de la conclusión: está guardada en `formatos/firma/` (desde 2026-12-18) y
+  `informe_sin_modelo.py` la pone sola con MPPS/CMA/RIF.
 
 ## Fotos del MediSono P12Exp (Policlínica San José), aprendido 2026-11-08
 - Foto vertical 2252×4000; la pantalla ocupa todo el ancho y se sale por la izquierda. El recorte automático dejó el marco
