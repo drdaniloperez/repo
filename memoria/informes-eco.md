@@ -395,6 +395,8 @@ si no lo tengo en la sesión.
   pielocalicial moderada izquierda.` `4) Edema perirrenal bilateral y congestión vascular local sugestivos de ITU.` `5) Edema interasa
   sugestivo de colitis moderada.` + `Nota:` "paciente hospitalizada en unidad de cuidados intensivos." Sin recomendación.
   10 imágenes: `--ancho-img 5.6 --compacto` → texto en pág. 1 e imágenes todas en pág. 2. ("subjetivo" dictado = sugestivo.)
+- **Microlitiasis vs litiasis** (Danilo, 2026-12-18): microlitiasis es SIEMPRE **< 0.25 cm**; un lito de 0.25 cm o más se escribe
+  **litiasis** (con su medida). Si no hay medida en pantalla, "Microlitiasis renal bilateral." sin medida.
 - **Vejiga poco llena** (Danilo, 2026-12-05): escribir **"semiplenificada"**, nunca "semirrepleta". Pared vesical pediátrica normal
   ≤ 0.3 cm distendida y ≤ 0.5 cm vacía o poco llena (Jequier y Rousseau, AJR 1987); capacidad esperada (edad + 2) × 30 mL. Con poco
   volumen: "con paredes de [X] cm de grosor, dentro de límites normales para su grado de plenificación".

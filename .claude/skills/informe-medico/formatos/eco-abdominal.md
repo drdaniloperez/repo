@@ -84,7 +84,7 @@ Conclusión:	1) …
 | Colecistectomía | "Vesícula Biliar: no posee por antecedente quirúrgico previo." | `No posee Vesícula Biliar por antecedente quirúrgico.` |
 | Páncreas ecogénico | "ecogenicidad aumentada" | — (preguntar si quiere diagnóstico) |
 | Litiasis renal (medida) | "con presencia de litiasis de [X] cm" | `Litiasis renal bilateral, RD: [X] cm, RI: [Y] cm.` / `Litiasis Renal derecha de [X] cm.` |
-| Microlitiasis (sin medida o < 0.4) | "con presencia de microlitiasis [de X cm]" | `Microlitiasis renal bilateral [RD: X cm RI: Y cm].` |
+| Microlitiasis (siempre < 0.25 cm; ≥ 0.25 cm = litiasis) | "con presencia de microlitiasis [de X cm]" | `Microlitiasis renal bilateral [RD: X cm RI: Y cm].` |
 | Pielocalectasia | "con Pielocalectasia leve/moderada" | `… con Dilatacion Pielocalicial bilateral leve.` / `Pielocalectasia Bilateral moderada.` |
 | Pielocalectasia + uréter proximal dilatado (niño) | "se evidencia dilatación de uréter proximal." | `Reflujo vesicouretral bilateral grado 2` + `Pielocalectasia Bilateral leve.` |
 | Edema interasas | "con presencia de edema interesa moderado sugestivo de colitis." | `Colitis moderada.` (o leve) |
