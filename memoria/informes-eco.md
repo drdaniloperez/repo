@@ -105,6 +105,16 @@ si no lo tengo en la sesión.
   fotos. Prostático: medidas y volumen tomados del cálculo del equipo ("Vol 70.94 cm³" → 70.9), IPP de otra foto; grado III
   si > 60 cm³. Renal con edema: "con edema perirenal leve" en cada riñón ("perineal" dictado = perirrenal).
 
+- **Apendicitis aguda en evolución en adulta, San José** (aprobado 2026-12-18, 35 años, emergencia, 5 fotos: H+VB, RD, APENDICE CECAL,
+  RI+B, V). Pidió en Intestino **todas las características ecográficas de apendicitis**: "…apéndice cecal como imagen tubular de fondo
+  ciego, aperistáltica y no compresible, de medidas long: [L] cm, diámetro transverso: [D] cm (normal < 0.6 cm), con paredes engrosadas
+  de [P] cm, que en corte transversal adopta imagen en diana, grasa pericecal y periapendicular hiperecogénica, con congestión vascular
+  local al doppler, íleo local y escaso líquido inflamatorio periapendicular, doloroso a la compresión y a la movilización del
+  transductor, hallazgos sugestivos de apendicitis aguda en evolución, no se observan colecciones ni plastrón apendicular…" (en la foto:
+  7 = largo, 8 = pared, 9 = diámetro, mm → cm). Conclusión `1) Apendicitis aguda en evolución.` `2) Litiasis renal bilateral, RD…, RI….`
+  y **la recomendación AL FINAL de la Nota**, no como línea tras la conclusión: `Nota:` "paciente quien acude por presentar dolor
+  abdominal de severa intensidad en fosa ilíaca derecha. Se sugiere valoración por cirugía general." (adulto → cirugía general).
+  Sin foto de páncreas pidió **medidas normales de adulto** (cabeza 2.5, cuerpo 1.5, cola 2.0 cm). Texto largo → `--compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
