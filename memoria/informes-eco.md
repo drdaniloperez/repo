@@ -116,6 +116,18 @@ si no lo tengo en la sesión.
   y **la recomendación AL FINAL de la Nota**, no como línea tras la conclusión: `Nota:` "paciente quien acude por presentar dolor
   abdominal de severa intensidad en fosa ilíaca derecha. Se sugiere valoración por cirugía general." (adulto → cirugía general).
   Sin foto de páncreas pidió **medidas normales de adulto** (cabeza 2.5, cuerpo 1.5, cola 2.0 cm). Texto largo → `--compacto`.
+- **Eco testicular + eco prostático del mismo adulto** (aprobados 2026-12-18, San José, 71 años; un PDF por estudio).
+  Testicular (L742, fotos "TEST DER", "TEST DERECHO HIDROCELE NO COMUNICANTE", "TEST IZQ"): "Bolsa escrotal derecha y testículo: capas
+  testiculares indemnes, con presencia de líquido anecoico que rodea al testículo, sin tabiques en su interior, de aproximadamente [N] cc,
+  sin comunicación con la cavidad abdominal, sugestivo de hidrocele no comunicante, testículo derecho de tamaño acorde a la edad, de
+  medidas [L] cm x [AP] cm…" → `1) Hidrocele no comunicante derecho de [N] cc aprox.` `2) Testículo izquierdo sin hallazgos patológicos.`
+  + "Se sugiere valoración por urología y tratamiento oportuno." **El volumen del hidrocele lo da él** (pantalla 16.4 cc → dictó 35 y luego
+  45 cc): manda su cifra. Sin doppler si no lo dicta. 3 fotos: `--ancho-img 5.8` + 3.ª centrada → 1 página.
+  Prostático HPB grado III (Vol 102.3 cm³, IPP 1.8 cm): "Próstata: de tamaño aumentado para la edad, **de forma irregular** (no
+  "globulosa"), de medidas long… trans… oblicua…, de contornos y bordes irregulares, parénquima heterogéneo e hipoecogénico a expensas de
+  la zona de transición (glándula central), con escasas calcificaciones en su interior, que deforma piso de vejiga con protrusión
+  intravesical." + "Vol prostático: [N] cm³    IPP: [N] cm" → `Conclusión: Hiperplasia prostática grado III.` (sin número) + "Se sugiere
+  valoración por urología." Grado dictado manda aunque el volumen sea > 100 cm³. Imágenes a 8.5 cm (`agrandar_imagenes.py`).
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
