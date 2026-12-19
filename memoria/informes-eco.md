@@ -146,6 +146,19 @@ si no lo tengo en la sesión.
   de Valsalva, sin colecciones ni signos inflamatorios en tejidos adyacentes." → `1) Defecto aponeurótico umbilical de [X] cm con epiplón
   en su interior.` + "Se sugiere valoración por cirugía pediátrica y conducta oportuna." + `Nota:` "paciente con dolor moderado a la
   palpación." (al final). Medida dictada (0.5) manda sobre la de pantalla (0.58). Una imagen: centrada a 10.5 cm, 16 pt antes → 1 página.
+- **Partes blandas: absceso perianal / quiste pilonoidal recidivante** (aprobado 2026-12-18, San José, 15 años, L742, 4 fotos
+  "REGION SACRA" ×2, "SUTURA", "TEJIDO DE GRANULACION"; moiré → `mejorar_imagenes.py`): "Región sacrococcígea: piel en donde se evidencia
+  cicatriz de cirugía anterior en región sacra, con orificio permeable en piel, sin secreción al momento de la evaluación, TCS con aumento
+  difuso de su ecogenicidad por cambios inflamatorios, donde se evidencian múltiples trayectos fistulosos perilesionales (3 o más), cortos,
+  hipoecogénicos, de bordes mal definidos, de [a], [b] y [c] cm de longitud respectivamente, con escaso líquido en su interior, con
+  movimiento de secreciones perilesionales al presionar con el transductor, que se dirigen hacia la superficie cutánea, ubicados a [X] cm
+  de la superficie de la piel, rodeados de tejido de granulación perilesional de aspecto hipoecogénico heterogéneo, se evidencian escasas
+  calcificaciones correspondientes a material de sutura o restos pilosos, sin extensión a fascia presacra ni compromiso de la cortical ósea
+  de sacro y cóccix, hallazgos sugestivos de quiste pilonoidal recidivante." (pidió quitar "sin colecciones organizadas ni abscesos").
+  Conclusión sin número: `Absceso perianal con múltiples trayectos fistulosos y escaso líquido, con posible origen de quiste pilonoidal
+  recidivante.` (quitó "quiste pilonoidal" como diagnóstico principal) + `Nota:` "paciente en tratamiento por cirugía general, con
+  antecedente de 2 intervenciones quirúrgicas por quiste pilonoidal, con recidiva del mismo. Se sugiere valoración por cirugía general o
+  coloproctología." 4 imágenes: 2 en pág. 1 bajo la firma, 2 en pág. 2.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
