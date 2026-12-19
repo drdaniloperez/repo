@@ -128,6 +128,15 @@ si no lo tengo en la sesión.
   la zona de transición (glándula central), con escasas calcificaciones en su interior, que deforma piso de vejiga con protrusión
   intravesical." + "Vol prostático: [N] cm³    IPP: [N] cm" → `Conclusión: Hiperplasia prostática grado III.` (sin número) + "Se sugiere
   valoración por urología." Grado dictado manda aunque el volumen sea > 100 cm³. Imágenes a 8.5 cm (`agrandar_imagenes.py`).
+- **Hipoplasia renal izquierda pediátrica** (aprobado 2026-12-18, San José, 12 años, eco renal, 4 fotos RD/RD/RI/RI): RD normal con la
+  descripción de énfasis renal + "con presencia de microlitiasis en seno renal" (sin medida en pantalla → sin medida). RI: "hipoplásico,
+  de tamaño disminuido para la edad y en comparación con el riñón contralateral (diferencia de [X] cm en su eje longitudinal), de medidas
+  long… transv…, de contornos irregulares y bordes mal definidos, parénquima heterogéneo con áreas hipoecogénicas y pérdida de la relación
+  córtico-medular, con dilatación pielocalicial moderada. Al eco doppler se evidencia escaso flujo vascular parenquimatoso." Conclusión
+  dictada `1) Microlitiasis renal derecha.` `2) Riñón izquierdo hipoplásico con pérdida de relación córtico-medular.` (la dilatación y el
+  doppler solo en la descripción) + UNA `Nota:` antecedente (hipoplasia desde el nacimiento, gammagrama con riñón disminuido, sin
+  controles) + "Se sugiere valoración por nefrología pediátrica para decidir conducta." Dos largos del mismo riñón en fotos distintas →
+  usar el de la foto con long × transv y preguntar.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
