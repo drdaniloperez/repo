@@ -159,6 +159,21 @@ si no lo tengo en la sesión.
   recidivante.` (quitó "quiste pilonoidal" como diagnóstico principal) + `Nota:` "paciente en tratamiento por cirugía general, con
   antecedente de 2 intervenciones quirúrgicas por quiste pilonoidal, con recidiva del mismo. Se sugiere valoración por cirugía general o
   coloproctología." 4 imágenes: 2 en pág. 1 bajo la firma, 2 en pág. 2.
+- **Ecodoppler testicular pediátrico: orquiepididimitis + hernia inguinal reductible + hidrocele reactivo** (aprobado 2026-12-19, San José,
+  5 años, Ci "menor", L742/Testicular, 4 fotos TD, TEST DER/HIDROCELE REACT (doppler), TI, "HERNIA INGUINAL DER REDUCTIBLE"). Título
+  "INFORME ECOGRÁFICO DOPPLER TESTICULAR"; intro "…con doppler color, examinando bolsas escrotales y regiones inguinales…". "Bolsa
+  escrotal derecha y testículo: piel escrotal engrosada con edema de tejidos blandos, se evidencia hidrocele reactivo de aproximadamente
+  [N] cc (volumen dictado), con líquido anecoico que rodea al testículo, testículo derecho en fondo de bolsa escrotal, de tamaño
+  aumentado en comparación con el contralateral, de medidas [a x b] cm…, parénquima heterogéneo e hipoecogénico, con edema
+  peritesticular, epidídimo engrosado y heterogéneo, con congestión vascular local. Al eco doppler color el testículo presenta señal
+  doppler positiva con congestión vascular local, hallazgos sugestivos de orquiepididimitis." "Región inguinal derecha: … anillo
+  inguinal permeable de [X] cm, con protrusión de epiplón…, que reduce a cavidad abdominal con la compresión del transductor…".
+  Contralateral normal con doppler conservado. Conclusión `1) Orquiepididimitis derecha.` `2) Hernia inguinal derecha complicada,
+  reductible.` (él la llamó complicada) `3) Hidrocele reactivo derecho.` + UNA `Nota:` motivo (aumento de volumen, dolor, flogosis;
+  al momento sin dolor, aumento leve) + "Se explora pared abdominal evidenciando hernia umbilical de gran tamaño, con defecto
+  aponeurótico umbilical de aproximadamente [X] cm, reductible." (hernia umbilical solo en la Nota) + "Se sugiere valoración por cirugía
+  pediátrica para conducta y tratamiento oportuno, y cumplir antibioticoterapia acordada con la madre por valoración pediátrica."
+  Texto y firma en pág. 1, 4 imágenes en pág. 2. ("flebosis" dictado = flogosis.)
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
