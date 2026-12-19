@@ -137,6 +137,15 @@ si no lo tengo en la sesión.
   doppler solo en la descripción) + UNA `Nota:` antecedente (hipoplasia desde el nacimiento, gammagrama con riñón disminuido, sin
   controles) + "Se sugiere valoración por nefrología pediátrica para decidir conducta." Dos largos del mismo riñón en fotos distintas →
   usar el de la foto con long × transv y preguntar.
+- **Abdominal + partes blandas en niño con microlitiasis y defecto umbilical con epiplón** (aprobados 2026-12-18, San José, 8 años, Ci
+  "menor"; un PDF por estudio). Abdominal con medidas de pantalla, microlitiasis sin medida, Intestino normal, sin Vejiga (sin foto) →
+  `1) Microlitiasis renal bilateral.` + **"Resto de estructuras dentro de límites normales."** (lo pidió). Partes blandas (L742, foto
+  "DEFECTO APONEUROTICO UMBILICAL"): "Región umbilical: piel de eco patrón normal, tejido celular subcutáneo de ecogenicidad conservada,
+  músculos rectos anteriores de patrón fibrilar conservado, se explora región umbilical en donde se evidencia defecto aponeurótico
+  umbilical de [X] cm de diámetro, de bordes bien definidos, con contenido en su interior (epiplón), el cual protruye al aplicar maniobra
+  de Valsalva, sin colecciones ni signos inflamatorios en tejidos adyacentes." → `1) Defecto aponeurótico umbilical de [X] cm con epiplón
+  en su interior.` + "Se sugiere valoración por cirugía pediátrica y conducta oportuna." + `Nota:` "paciente con dolor moderado a la
+  palpación." (al final). Medida dictada (0.5) manda sobre la de pantalla (0.58). Una imagen: centrada a 10.5 cm, 16 pt antes → 1 página.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
