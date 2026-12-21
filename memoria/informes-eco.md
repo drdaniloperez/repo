@@ -183,6 +183,13 @@ si no lo tengo en la sesión.
   no se corten las medidas). Para que el RIF quede en pág. 1 se quitaron frases de plantilla ("adecuadamente visible con movilidad
   respiratoria normal", "a su alrededor", "sin ganglios… ni masas…"). Fotos .jpg del teléfono pueden venir rotadas por EXIF →
   `ImageOps.exif_transpose` antes de recortar.
+- **Partes blandas: absceso occipital drenando** (aprobado 2026-12-21, San José, adulto, L742, 2 fotos "ABSCESO REGION OCCIPITAL" con
+  D1/D2/D3 + V): "Región occipital: piel engrosada, TCS con aumento difuso de su ecogenicidad por cambios inflamatorios, donde se evidencia
+  colección líquida hipoecogénica heterogénea, de bordes irregulares mal definidos, con detritos en su interior, de aproximadamente [N] cc,
+  de medidas [a x b x c] cm, sugestiva de absceso, el cual al momento de la evaluación se encuentra drenando escasa secreción purulenta,
+  sin relación con planos musculares profundos, tabla ósea occipital indemne." (el volumen lo dictó él: 5 cc aunque la pantalla daba
+  0.12 cc; se le avisó y dejó ambos). Conclusión sin número `Absceso en región occipital de [a x b x c] cm.` + `Nota:` "se sugiere
+  continuar con curas y cumplir antibioticoterapia." ("acceso" dictado = absceso.) 2 fotos → 1 página.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
