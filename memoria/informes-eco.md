@@ -174,6 +174,15 @@ si no lo tengo en la sesión.
   aponeurótico umbilical de aproximadamente [X] cm, reductible." (hernia umbilical solo en la Nota) + "Se sugiere valoración por cirugía
   pediátrica para conducta y tratamiento oportuno, y cumplir antibioticoterapia acordada con la madre por valoración pediátrica."
   Texto y firma en pág. 1, 4 imágenes en pág. 2. ("flebosis" dictado = flogosis.)
+- **Abdominopélvico de mujer joven con litiasis renal bilateral y colitis moderada** (aprobado 2026-12-21, San José, 28 años, 11 fotos
+  H, VB, P, RD, RI, B (dos tramos), COLITIS (pared 0.4 cm), V (vol. de pantalla, 43 cc → "semiplenificada"), U, OD, OI). Útero y ovarios
+  normales con medidas de pantalla. Conclusión `1) Litiasis renal bilateral, RD: [X] cm, RI: [Y] cm.` (medidas dictadas, 1 decimal, mandan
+  sobre la pantalla) `2) Colitis moderada.` + "Resto de estructuras dentro de límites normales." + `Nota:` "se sugiere valoración por
+  ginecología oportuna." (la pidió aunque útero y ovarios sean normales). **11 imágenes en 3 columnas** en la pág. 2
+  (`informe_sin_modelo.py --ancho-img 5.6 --compacto` + `scripts/imagenes_tres_columnas.py "<docx>" 5.6`, tabla de ancho fijo para que
+  no se corten las medidas). Para que el RIF quede en pág. 1 se quitaron frases de plantilla ("adecuadamente visible con movilidad
+  respiratoria normal", "a su alrededor", "sin ganglios… ni masas…"). Fotos .jpg del teléfono pueden venir rotadas por EXIF →
+  `ImageOps.exif_transpose` antes de recortar.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
