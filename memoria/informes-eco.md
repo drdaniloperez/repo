@@ -190,6 +190,14 @@ si no lo tengo en la sesión.
   sin relación con planos musculares profundos, tabla ósea occipital indemne." (el volumen lo dictó él: 5 cc aunque la pantalla daba
   0.12 cc; se le avisó y dejó ambos). Conclusión sin número `Absceso en región occipital de [a x b x c] cm.` + `Nota:` "se sugiere
   continuar con curas y cumplir antibioticoterapia." ("acceso" dictado = absceso.) 2 fotos → 1 página.
+- **Abdominal geriátrico: esteatosis leve, barro biliar escaso, quistes renales simples bilaterales y colitis** (aprobado 2026-12-21,
+  San José, 89 años, 8 fotos H, VB, P, RD ×2, RI, RI+B, COLITIS). Hígado con la descripción de esteatosis leve + "sugestivo de
+  esteatosis hepática leve"; Vesícula "de paredes engrosadas… con presencia de escaso barro biliar en su porción declive, sin litos…, sin
+  líquido perivesicular" (sin cifra de pared si no la mide); cada riñón con un quiste: "se evidencia imagen quística de forma redondeada,
+  contenido anecoico, paredes finas y bordes bien definidos, con reforzamiento acústico posterior, de medidas a x b cm, sugestiva de
+  quiste renal simple". Conclusión `1) Esteatosis hepática leve.` `2) Vesícula de paredes engrosadas con escaso barro biliar.`
+  `3) Quistes renales simples bilaterales Bosniak I, RD: a x b cm, RI: c x d cm.` `4) Colitis moderada.` Sin Nota ni recomendación,
+  sin vejiga (sin foto). Aprobó sin responder dudas (RD 7.9 cm sin calificar, bazo 4+5 tramos = 10.0 cm). `--ancho-img 6.6 --compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
