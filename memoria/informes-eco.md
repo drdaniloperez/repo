@@ -211,6 +211,13 @@ si no lo tengo en la sesión.
   `1) Orquitis postraumática izquierda.` `2) Hidrocele reactivo izquierdo de [N] cc aprox.` `3) Varicocele izquierdo grado II.`
   `4) Varicocele derecho grado I.` + UNA `Nota:` motivo (traumatismo, aumento de volumen) + "Se sugiere valoración por urología,
   crioterapia y analgésico." Texto y firma en pág. 1, 6 imágenes en pág. 2 (ancho por defecto).
+- **Gastroenteritis pediátrica con microlitiasis renal bilateral** (aprobado 2026-12-22, San José, 6 años, Ci "menor", 7 fotos H, VB, P,
+  RD, RI+B, COLITIS, V). Riñones "con presencia de microlitiasis menor de 0.25 cm en seno renal" (dictó "< 0.25"; en pantalla 0.24 y
+  0.253 cm → conclusión sin medidas). Intestino: "peristaltismo aumentado, con presencia de abundantes gases y heces semilíquidas en
+  lumen intestinal, con edema interasa moderado sugestivo de gastroenteritis, sin evidencia de líquido libre…" (aunque la foto diga
+  COLITIS, corrigió la conclusión de "Colitis moderada…" a edema interasa). Conclusión `1) Microlitiasis renal bilateral.` `2) Edema
+  interasa moderado sugestivo de gastroenteritis.` + `Nota:` "se sugiere valoración pediátrica oportuna." Vejiga con volumen de pantalla
+  (32.6 cc → "semiplenificada"). `--ancho-img 6.6 --compacto`. ("subjetivo" dictado = sugestivo.)
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
