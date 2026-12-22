@@ -198,6 +198,19 @@ si no lo tengo en la sesión.
   quiste renal simple". Conclusión `1) Esteatosis hepática leve.` `2) Vesícula de paredes engrosadas con escaso barro biliar.`
   `3) Quistes renales simples bilaterales Bosniak I, RD: a x b cm, RI: c x d cm.` `4) Colitis moderada.` Sin Nota ni recomendación,
   sin vejiga (sin foto). Aprobó sin responder dudas (RD 7.9 cm sin calificar, bazo 4+5 tramos = 10.0 cm). `--ancho-img 6.6 --compacto`.
+- **Doppler testicular de adulto: orquitis postraumática + hidrocele reactivo + varicocele bilateral** (aprobado 2026-12-22, San José,
+  36 años, L742/Testicular, 6 fotos TEST IZQ, HIDROCELE REACTIVO IZQ, VARICOCELE IZQ GRADO 2 (doppler y escala de grises), TEST DER,
+  VARICOCELE DER GRADO 1). Intro "…con doppler color, examinando bolsas escrotales y cordones espermáticos…"; lado afectado primero:
+  "Bolsa escrotal izquierda y testículo: piel escrotal engrosada con edema de tejidos blandos, se evidencia hidrocele reactivo de
+  aproximadamente [N] cc (volumen dictado manda; en pantalla daba ~0.3 cc), …, testículo izquierdo en fondo de bolsa escrotal, de medidas
+  [a x b] cm, …, túnica albugínea íntegra, parénquima heterogéneo e hipoecogénico, con edema peritesticular, sin evidencia de hematoma ni
+  fractura testicular. Al eco doppler color el testículo presenta señal doppler positiva con congestión vascular local, hallazgos
+  sugestivos de orquitis postraumática. Plexo venoso pampiniforme con dilatación de estructuras venosas tubulares, serpiginosas y
+  anecoicas, con flujo venoso al doppler color, sugestivo de varicocele izquierdo grado II." Contralateral normal + "Plexo venoso
+  pampiniforme con discreta dilatación…, sugestivo de varicocele derecho grado I." (sin calibre de venas si no lo da). Conclusión
+  `1) Orquitis postraumática izquierda.` `2) Hidrocele reactivo izquierdo de [N] cc aprox.` `3) Varicocele izquierdo grado II.`
+  `4) Varicocele derecho grado I.` + UNA `Nota:` motivo (traumatismo, aumento de volumen) + "Se sugiere valoración por urología,
+  crioterapia y analgésico." Texto y firma en pág. 1, 6 imágenes en pág. 2 (ancho por defecto).
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
