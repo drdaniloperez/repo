@@ -218,6 +218,19 @@ si no lo tengo en la sesión.
   COLITIS, corrigió la conclusión de "Colitis moderada…" a edema interasa). Conclusión `1) Microlitiasis renal bilateral.` `2) Edema
   interasa moderado sugestivo de gastroenteritis.` + `Nota:` "se sugiere valoración pediátrica oportuna." Vejiga con volumen de pantalla
   (32.6 cc → "semiplenificada"). `--ancho-img 6.6 --compacto`. ("subjetivo" dictado = sugestivo.)
+- **Tiroides con patrón de hipotiroidismo + quiste derecho + nódulo mixto izquierdo** (aprobado 2026-12-22, San José, 46 años, L742/Thyroid,
+  2 fotos: LTD/LTI con 3 medidas por lóbulo + istmo "I", y QT/NT). Pidió "describirlo lo mejor posible" según la base: cada lóbulo
+  "imagen transversal de forma piramidal con base superior, de contornos regulares y bordes poco definidos, parénquima heterogéneo,
+  difusamente hipoecogénico respecto a la musculatura pretiroidea, con múltiples áreas hipoecogénicas mal definidas y finos tractos
+  ecogénicos en su interior, de medidas A x B x C cm" (patrón de tiroiditis autoinmune/Hashimoto, causa más frecuente de hipotiroidismo).
+  Quiste: "quiste simple de forma ovalada, de paredes finas y contenido anecoico, de bordes bien definidos, sin calcificaciones, de medidas
+  a x b cm, que no deforma la anatomía del órgano". Nódulo: "nódulo tiroideo mixto, hipoecogénico, de forma ovalada, de bordes definidos,
+  con escasas calcificaciones en su interior, de medidas a x b cm, con escasa vascularidad al doppler color, que no deforma la anatomía del
+  órgano" + "Relación conservada con tráquea y paquete vascular carotídeo-yugular." Medidas con 2 decimales redondeando (1.89 mm → 0.19).
+  Conclusión `1) Quiste tiroideo simple derecho de a x b cm.` `2) Nódulo tiroideo izquierdo mixto de a x b cm.` `3) Parénquima heterogéneo
+  con áreas hipoecogénicas sugestivo de hipotiroidismo.` + **Tirads 3** (él lo fija aunque ACR daría 4 si es sólido hipoecoico; se le avisó)
+  + "Se sugiere realización de hormonas tiroideas y valoración por endocrino oportuna." (alineada con `fix.py`). Sin volumen (solo cortes
+  transversales). 2 fotos a 8.5 cm en pág. 2. ("subjetiva" = sugestiva; "T-RAX" = Tirads.)
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
