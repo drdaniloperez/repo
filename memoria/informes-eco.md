@@ -236,6 +236,17 @@ si no lo tengo en la sesión.
   **litiasis** (regla < 0.25 cm) y se le avisó; aprobó `2) Litiasis renal derecha de 0.47 cm y microlitiasis renal izquierda.` (RI sin
   medida). Hígado graso: él dice **"grado 1"** → "sugestivo de esteatosis hepática grado I" y `1) Esteatosis hepática grado I.` (con la
   descripción de esteatosis leve). `3) Colitis moderada.` Sin Nota ni recomendación, sin vejiga (sin foto). `--ancho-img 6.6 --compacto`.
+- **Tiroides con lesión derecha sugestiva de CA + nódulo izquierdo** (aprobado 2026-12-23, San José, adulta mayor, L742/Thyroid, 4 fotos
+  "REGION CERVICOLATERAL DER", "LESION CERVICOLATERAL DER", LTI con N e I, "NODULO"). Lóbulo derecho: "en relación con el lóbulo tiroideo
+  derecho se evidencia lesión de gran tamaño que ocupa la región cervicolateral derecha, de forma irregular, ecomixta, con septos en su
+  interior y abundantes calcificaciones, con áreas quísticas anecoicas y áreas hipoecogénicas, de bordes poco definidos, de medidas a x b cm
+  y c x d cm en sus distintos cortes, con flujo doppler positivo en sus áreas hipoecogénicas, que comprime parcialmente el paquete vascular
+  carotídeo derecho, indolora a la compresión con el transductor y no móvil, sugestiva de carcinoma de tiroides." LTI "de tamaño aumentado…"
+  + nódulo "que deforma parcialmente el lóbulo tiroideo izquierdo" (sin calificativos: no los dictó). Conclusión `1) Lesión ecomixta tiroidea
+  derecha de gran tamaño sugestiva de CA de tiroides.` `2) Nódulo tiroideo izquierdo de a x b cm que deforma parcialmente el lóbulo.`
+  `3) Lóbulo tiroideo izquierdo aumentado de tamaño.` + **Tirads 5** + UNA `Nota:` motivo (aumento de volumen cervicolateral, ingurgitación
+  yugular, indoloro, no móvil) + "Se sugiere valoración por cirugía de cabeza y cuello con conductas oportunas según condición del paciente."
+  Apellidos dictados con sonido b/v: confirmar la grafía contra el nombre de la pantalla.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
