@@ -251,6 +251,15 @@ si no lo tengo en la sesión.
   + **Tirads 5** + UNA `Nota:` "paciente quien acude por presentar aumento de volumen en región cervicolateral derecha de evolución de larga
   data, con ingurgitación yugular, indoloro, no móvil. Se sugiere valoración por cirugía de cabeza y cuello con conductas oportunas según
   condición del paciente." Apellidos dictados con sonido b/v: confirmar la grafía contra el nombre de la pantalla.
+- **Partes blandas: herida abierta con exposición ósea en región cubital distal** (aprobado 2026-12-23, San José, adulta mayor, L742, 3 fotos
+  sin medidas, una rotulada "BRAZO DERECHO REGION CUBITAL DISTAL"). Intro "…examinando brazo derecho en su región cubital distal…" (él lo
+  llama así: no cambiar a "antebrazo"). "Región cubital distal derecha: se evidencia herida abierta con solución de continuidad de piel, escaso
+  tejido celular subcutáneo, con exposición ósea, con escaso líquido inflamatorio perilesional, lecho con tejido de granulación de aspecto
+  hipoecogénico heterogéneo, rodeado de áreas hiperecogénicas circundantes que corresponden a tejido neoformado y fibrosis, tejido perilesional
+  con inflamación local moderada, sin colecciones ni abscesos al momento de la exploración." → `1) Herida abierta con exposición ósea en región
+  cubital distal derecha.` `2) Escaso líquido inflamatorio perilesional con tejido de granulación y fibrosis.` + `Nota:` "se sugiere curas
+  diarias y revisión médica oportuna." Pidió **mejorar la calidad y agrandar** las 3 imágenes sin pasar a 2 páginas: `mejorar_imagenes.py`
+  → hq/*.png, `--ancho-img 6.2` + `imagenes_tres_columnas.py … 6.2` (una fila) y 12 pt tras "RIF:" para separarlas de la firma.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
