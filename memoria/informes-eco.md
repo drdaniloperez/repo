@@ -231,6 +231,11 @@ si no lo tengo en la sesión.
   con áreas hipoecogénicas sugestivo de hipotiroidismo.` + **Tirads 3** (él lo fija aunque ACR daría 4 si es sólido hipoecoico; se le avisó)
   + "Se sugiere realización de hormonas tiroideas y valoración por endocrino oportuna." (alineada con `fix.py`). Sin volumen (solo cortes
   transversales). 2 fotos a 8.5 cm en pág. 2. ("subjetiva" = sugestiva; "T-RAX" = Tirads.)
+- **Abdominal de adulta: esteatosis grado I, litiasis RD y colitis moderada** (aprobado 2026-12-23, San José, 36 años, 7 fotos H, VB,
+  P, RD (con lito 4.78 mm), RI, B (dos tramos), COLITIS). Dictó "microlitiasis renal bilateral" pero el lito RD medía 0.47 cm → se escribió
+  **litiasis** (regla < 0.25 cm) y se le avisó; aprobó `2) Litiasis renal derecha de 0.47 cm y microlitiasis renal izquierda.` (RI sin
+  medida). Hígado graso: él dice **"grado 1"** → "sugestivo de esteatosis hepática grado I" y `1) Esteatosis hepática grado I.` (con la
+  descripción de esteatosis leve). `3) Colitis moderada.` Sin Nota ni recomendación, sin vejiga (sin foto). `--ancho-img 6.6 --compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
