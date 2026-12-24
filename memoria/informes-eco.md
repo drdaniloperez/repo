@@ -290,6 +290,16 @@ si no lo tengo en la sesión.
   presentar ictericia generalizada, con hallazgos sugestivos de obstrucción de vía biliar distal. Se sugiere TAC o colangioresonancia y
   valoración por cirugía general oportuna." ("Windsor" dictado = Wirsung; "subjetiva" = sugestiva.) `--ancho-img 6.6 --compacto` y quitar
   frases repetidas de plantilla para que el RIF quede en pág. 1.
+- **Colecistitis aguda litiásica con microlitiasis renal** (aprobado 2026-12-24, San José, adulta, 7 fotos H, VB (1-2 = long × transv,
+  3-6 = litos), VB "LITOS", P, RD, RI, B (dos tramos)). Pidió "signo de Murphy ecográfico positivo" ("múltiplo gráfico" dictado) y una
+  vesícula "patológica obviamente" en la descripción: "de forma conservada, de medidas long… transv…, de paredes engrosadas de forma difusa,
+  de contornos irregulares, con contenido heterogéneo dado por presencia de barro biliar en su porción declive y múltiples imágenes ecogénicas
+  móviles en su interior que dejan sombra acústica posterior, compatibles con litos, los de mayor tamaño de [X] y [Y] cm, con signo de Murphy
+  ecográfico positivo (dolor a la compresión con el transductor sobre la vesícula), hallazgos sugestivos de colecistitis aguda litiásica."
+  Conclusión SOLO con lo que él dictó (sin medida de lito): `1) Vesícula biliar de paredes engrosadas con barro y litos sugestiva de
+  colecistitis aguda.` `2) Microlitiasis renal bilateral.` (dictó "moderada": no se gradúa, quedó sin grado) + "Resto de estructuras dentro
+  de límites normales." (lo dictó) + `Nota:` "se sugiere valoración por cirugía general." Sin vejiga ni colitis (sin foto).
+  `--ancho-img 6.6 --compacto` → RIF en pág. 1.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
