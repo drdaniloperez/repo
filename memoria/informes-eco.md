@@ -272,6 +272,24 @@ si no lo tengo en la sesión.
   que reporta niveles de T4 por debajo del percentil normal para la edad. Se sugiere repetir perfil tiroideo (TSH y T4 libre) y control
   evolutivo, y en caso de persistir alterado, valoración oportuna por endocrinología pediátrica." Lóbulos de ~0.5–0.7 cm en transversal
   (límite bajo): se le avisó y aprobó "acorde a la edad". Sin volumen (sin corte longitudinal). 2 imágenes a 8.5 cm en pág. 2.
+- **Ictericia obstructiva por lesión en cabeza de páncreas** (aprobado 2026-12-24, San José, adulto mayor, 8 fotos H, VB, páncreas (rotulada
+  "COLEDOCO" en pantalla pero era la lesión de cabeza: 7 y 8 = medidas de la lesión), RD, QUISTES RENALES DER, RI ×2, B). Pidió **releer todo
+  para que sea coherente con el diagnóstico**: hígado "…de tamaño aumentado… sugestivo de hepatomegalia leve" (LD 14.0 cm < 15.5: se le avisó
+  y la sostuvo); Vesícula "no distendida, de paredes marcadamente engrosadas de forma difusa, con halo hiperecogénico que rodea la misma, con
+  presencia de barro biliar en su porción declive, sin presencia de litos…"; **Vías biliares:** "conducto colédoco dilatado, de [X] cm de
+  calibre (normal < 0.6 cm), vías biliares intrahepáticas congestivas con dilatación leve, sin evidencia de imágenes litiásicas en su trayecto
+  visible, secundaria a compresión en cabeza pancreática." ("0.9 milímetros" dictado = 0.9 cm). **Páncreas:** "cabeza pancreática aumentada de
+  volumen, de contornos irregulares, donde se evidencia imagen redondeada, de bordes poco definidos, de medidas a x b cm, con congestión
+  vascular localizada, que comprime la porción intrapancreática del colédoco con dilatación retrógrada de la vía biliar, sugestiva de neoplasia
+  de cabeza de páncreas. Cuerpo y cola de forma conservada, de medidas cuerpo… cola…, parénquima homogéneo…, conducto pancreático principal
+  (Wirsung) no dilatado, sin colecciones ni líquido peripancreático." (pidió "medidas del páncreas en general": sin foto → cuerpo 1.5 y cola
+  2.0 normales de adulto, cabeza sin cifra). Riñones con quistes simples + "con dilatación pielocalicial leve" del izquierdo. Conclusión por
+  importancia clínica: `1) Imagen en cabeza de páncreas sugestiva de neoplasia que comprime vía biliar.` `2) Colédoco dilatado de X cm con
+  dilatación leve de vía biliar intrahepática.` `3) Vesícula de paredes marcadamente engrosadas con barro biliar.` `4) Hepatomegalia leve.`
+  `5) Quistes renales simples bilaterales Bosniak I.` `6) Dilatación pielocalicial leve izquierda.` + `Nota:` "paciente quien acude por
+  presentar ictericia generalizada, con hallazgos sugestivos de obstrucción de vía biliar distal. Se sugiere TAC o colangioresonancia y
+  valoración por cirugía general oportuna." ("Windsor" dictado = Wirsung; "subjetiva" = sugestiva.) `--ancho-img 6.6 --compacto` y quitar
+  frases repetidas de plantilla para que el RIF quede en pág. 1.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
