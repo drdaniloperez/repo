@@ -130,3 +130,17 @@ CIRUJANO PEDIATRA-ECOGRAFISTA
 MPPS:[MPPS] CMA: [CMA]
 RIF: [RIF]
 ```
+
+## Ejemplo APROBADO: valoración neonatal en UCIN sin signos vitales (Colina, 2026-12-28)
+Llamado de neonatología para tubo de tórax en recién nacido de 24 h. Generado sin modelo con `scripts/evaluacion_sin_modelo.py`
+(logo COLINA, sin logo DP porque no estaba en la sesión; firma guardada). Datos: Px / Ci: Menor / Edad: 24 horas de nacido /
+Fecha / Hora: 6:15pm.
+- "Motivo de consulta: dificultad respiratoria / neumotórax."
+- "Se trata de recién nacido masculino de 24 horas de vida, quien presenta dificultad respiratoria, motivo por el cual el servicio de
+  neonatología realiza radiografía de tórax donde se evidencia neumotórax bilateral, ameritando colocación de tubo de tórax, por lo que
+  se solicita valoración por cirugía pediátrica. Se acude al llamado del servicio de neonatología, donde se valora paciente."
+- "Examen Físico: paciente intubado, conectado a ventilación mecánica, sin signos vitales presentes al momento de la valoración."
+- "El servicio de neonatología realiza maniobras de reanimación cardiopulmonar sin éxito, por lo que se difiere procedimiento
+  solicitado (colocación de tubo de tórax)."
+- IDX **solo diagnósticos** (pidió quitar "Paciente sin signos vitales"): `1) Neumotórax bilateral / bulas.` `2) Síndrome de dificultad
+  respiratoria del recién nacido.` Sin la frase de cierre "sin criterio quirúrgico… avisar al consignar".
