@@ -300,6 +300,19 @@ si no lo tengo en la sesión.
   colecistitis aguda.` `2) Microlitiasis renal bilateral.` (dictó "moderada": no se gradúa, quedó sin grado) + "Resto de estructuras dentro
   de límites normales." (lo dictó) + `Nota:` "se sugiere valoración por cirugía general." Sin vejiga ni colitis (sin foto).
   `--ancho-img 6.6 --compacto` → RIF en pág. 1.
+- **Abdominopélvico geriátrico de hombre: litiasis renal con ureteropielocalectasia, colelitiasis, HPB III, ITU y colitis** (aprobado
+  2026-12-28, San José, adulto mayor, 9 fotos H, VB, RD, RI (9 = lito), B (dos tramos), "COLITIS SEVERA", V, P (D1-D3 + V 87.5 cm³), PI
+  (2 = IPP)). Páncreas sin foto por gases: "no visible, de difícil valoración por interposición de abundante gas intestinal." RI: "…con
+  pérdida parcial de la relación córtico-medular (solo el izquierdo), con presencia de litiasis de [X] cm…, con dilatación pielocalicial
+  moderada que involucra porción proximal del uréter, con uréter proximal dilatado…". Intestino "peristaltismo lento… con edema interasa
+  moderado sugestivo de colitis" (la foto decía SEVERA: manda lo dictado). Vejiga "de paredes engrosadas…, con volumen de [V] cc, sugestiva
+  de infección del tracto urinario. Piso vesical deformado por impronta prostática." + Próstata grado III (forma irregular) + "Vol prostático:
+  [N] cm³    IPP: [N] cm" en línea aparte. Pidió **unir los puntos renales en uno** aunque ocupe 2 líneas (sangría francesa): `1) Litiasis
+  renal bilateral (RI: X cm) con dilatación pielocalicial moderada izquierda que involucra uréter proximal y pérdida parcial de la relación
+  córtico-medular izquierda.` `2) Litiasis vesicular múltiple con barro biliar moderado y paredes engrosadas.` `3) Vejiga de paredes
+  engrosadas sugestiva de ITU.` `4) Hiperplasia prostática grado III.` `5) Edema interasa moderado sugestivo de colitis con peristaltismo
+  lento.` `6) Esteatosis hepática leve.` + `Nota:` "se sugiere valoración por medicina interna y urología oportuna." (solo la sugerencia,
+  sin motivo). 9 imágenes en 3 columnas (`--ancho-img 5.6 --compacto` + `imagenes_tres_columnas.py … 5.6`) → texto y firma en pág. 1.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
