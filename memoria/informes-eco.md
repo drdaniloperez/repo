@@ -313,6 +313,17 @@ si no lo tengo en la sesión.
   engrosadas sugestiva de ITU.` `4) Hiperplasia prostática grado III.` `5) Edema interasa moderado sugestivo de colitis con peristaltismo
   lento.` `6) Esteatosis hepática leve.` + `Nota:` "se sugiere valoración por medicina interna y urología oportuna." (solo la sugerencia,
   sin motivo). 9 imágenes en 3 columnas (`--ancho-img 5.6 --compacto` + `imagenes_tres_columnas.py … 5.6`) → texto y firma en pág. 1.
+- **Dengue pediátrico con poliserositis, edema de pared vesicular y microlitiasis** (aprobado 2026-12-29, San José, 10 años, 8 fotos H, VB,
+  VB (plegada, sin medidas), P, RD, RI+B (bazo en dos tramos), V, "LIQUIDO LIBRE 15 CC"). Hígado con la plantilla de dengue "de tamaño
+  aumentado para la edad… sugestivo de hepatomegalia leve" (LD 12.3 cm: se le avisó que quizá no supera el límite por edad y la sostuvo) y
+  "con escaso líquido libre en espacio hepatorrenal (Morrison)" (no poner "sin líquido perihepático" si hay líquido en Morrison). Vesícula
+  "de paredes engrosadas de forma difusa por edema de pared, de [X] cm de grosor…" (0.28 cm: **en niños lo considera engrosada**, pidió
+  la cifra). Intestino "…escaso líquido libre en cavidad abdominal, en espacio de Morrison y fondo de saco, de aproximadamente [N] cc,
+  sugestivo de poliserositis…" ("policerositis" dictado = poliserositis). Conclusión `1) Hepatomegalia leve.` `2) Vesícula biliar de
+  paredes engrosadas por edema.` `3) Escaso líquido libre en Morrison y fondo de saco sugestivo de poliserositis.` (los cc solo en la
+  descripción para que quepa en una línea) `4) Microlitiasis renal bilateral.` (lito RD de 0.31 cm en pantalla: se le avisó, pero **mandó
+  microlitiasis** → descripción también sin medida) + `Nota:` "paciente con diagnóstico de dengue, con hallazgos ecográficos atribuibles
+  al mismo cuadro." Sin recomendación. `--ancho-img 6.6 --compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
