@@ -342,6 +342,15 @@ si no lo tengo en la sesión.
   hallazgos patológicos.` + **Birads 1**, **sin Nota** (pidió quitar la del motivo "previo a cirugía estética"). Si una foto de 4 cuadrantes
   no trae rótulos y la otra sí, **rotularla igual** con `scripts/rotular_cuadrantes.py` (CSE/CSI arriba, CIE/CII abajo, amarillo como el
   equipo: "quedó perfecto"). 2 imágenes a 9 cm (`agrandar_imagenes.py`) → 1 página.
+- **Microlitiasis escasa + dilatación pielocalicial leve en preescolar** (aprobado 2026-12-30, San José, 2 años, Ci "menor", 8 fotos H, VB,
+  P, RD ×2 (3 = microlito), RI (3 = microlito), B (3 calipers: 1+2 = largo, 3 = transv), V con volumen de pantalla). Cada riñón: "de forma y
+  contornos regulares, de medidas…, parénquima heterogéneo de grosor conservado, ecogenicidad conservada, conservando la relación médula corteza,
+  con presencia de escasa microlitiasis en seno renal de [X] cm, [con dilatación pielocalicial leve | sin presencia de Pielocalectasia], uréter
+  proximal no dilatado, sin líquido perirrenal." Vejiga **sin nada que suene patológico** (quitar "semiplenificada"): "de forma conservada, de
+  contornos regulares, de paredes delgadas, de contenido anecoico, sin hallazgos patológicos, de medidas…, con volumen de [V] cc." Conclusión
+  `1) Microlitiasis renal bilateral escasa.` `2) Dilatación pielocalicial leve derecha.` + "Resto de estructuras dentro de límites normales para
+  la edad." + `Nota:` "al examen físico se evidencia defecto aponeurótico umbilical. Se sugiere valoración oportuna según edad por cirujano
+  pediatra." (pidió **quitar el motivo de referencia del pediatra**). `--ancho-img 6.6 --compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
