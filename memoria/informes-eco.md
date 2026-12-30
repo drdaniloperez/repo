@@ -332,6 +332,16 @@ si no lo tengo en la sesión.
   sugestivos de adenitis mesentérica…" (ganglios sin foto → sin medida). Conclusión SOLO con lo dictado: `1) Microlitiasis renal bilateral.`
   `2) Edema interasa leve sugestivo de gastroenteritis.` `3) Adenitis mesentérica.` + `Nota:` "se sugiere valoración por pediatría."
   (pidió **no** poner "Resto de estructuras…"). Nombre compuesto dictado separado que en pantalla va junto → escribirlo en una palabra.
+- **Mamario normal prequirúrgico con descripción detallada** (aprobado 2026-12-30, San José, adulta joven, L741/Breast, 2 fotos de 4
+  cuadrantes "MAMA DERECHA" / "MAMA IZQUIERDA"). Intro "…transductor LINEAL de alta frecuencia…, examinando los 4 cuadrantes de ambas mamas,
+  complejo areola pezón y regiones axilares…". Cada mama: "piel de grosor y ecogenicidad conservados, tejido celular subcutáneo sin
+  alteraciones, ligamentos de Cooper conservados, tejido glandular mamario heterogéneo con ecoestructura fibroglandular conservada acorde a la
+  edad, sin presencia de nódulos, quistes, calcificaciones ni distorsión de la arquitectura de acuerdo con los 4 cuadrantes examinados.
+  Conductos galactóforos no dilatados. Complejo areola pezón sin alteraciones, sin retracciones. Plano muscular pectoral de patrón fibrilar
+  conservado. Cola de Spence de configuración normal, sin ganglios patológicos en región axilar." → `1) Mamas dentro de límites normales, sin
+  hallazgos patológicos.` + **Birads 1**, **sin Nota** (pidió quitar la del motivo "previo a cirugía estética"). Si una foto de 4 cuadrantes
+  no trae rótulos y la otra sí, **rotularla igual** con `scripts/rotular_cuadrantes.py` (CSE/CSI arriba, CIE/CII abajo, amarillo como el
+  equipo: "quedó perfecto"). 2 imágenes a 9 cm (`agrandar_imagenes.py`) → 1 página.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
