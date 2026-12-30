@@ -324,6 +324,14 @@ si no lo tengo en la sesión.
   conclusión; la ubicación Morrison/fondo de saco queda en la descripción para que quepa en una línea) `4) Microlitiasis renal bilateral.` (lito RD de 0.31 cm en pantalla: se le avisó, pero **mandó
   microlitiasis** → descripción también sin medida) + `Nota:` "paciente con diagnóstico de dengue, con hallazgos ecográficos atribuibles
   al mismo cuadro." Sin recomendación. `--ancho-img 6.6 --compacto`.
+- **Gastroenteritis leve + adenitis mesentérica + microlitiasis en preescolar** (aprobado 2026-12-29, San José, 8 fotos H, VB, P, RD, RI,
+  B (dos tramos), "COLITIS SEVERA" (manda lo dictado: leve), V). Riñones "con presencia de microlitiasis de [X] cm en seno renal" (medida de
+  pantalla **solo en la descripción**; conclusión sin medidas). Intestino: "peristaltismo moderado, con presencia de gases y abundantes heces
+  en colon izquierdo, con edema interasa leve sugestivo de gastroenteritis, sin signos de obstrucción intestinal, se evidencian múltiples
+  ganglios linfáticos mesentéricos aumentados de tamaño, de forma ovalada, hipoecogénicos, de bordes definidos, con hilio graso conservado,
+  sugestivos de adenitis mesentérica…" (ganglios sin foto → sin medida). Conclusión SOLO con lo dictado: `1) Microlitiasis renal bilateral.`
+  `2) Edema interasa leve sugestivo de gastroenteritis.` `3) Adenitis mesentérica.` + `Nota:` "se sugiere valoración por pediatría."
+  (pidió **no** poner "Resto de estructuras…"). Nombre compuesto dictado separado que en pantalla va junto → escribirlo en una palabra.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
