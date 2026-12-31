@@ -351,6 +351,14 @@ si no lo tengo en la sesión.
   `1) Microlitiasis renal bilateral escasa.` `2) Dilatación pielocalicial leve derecha.` + "Resto de estructuras dentro de límites normales para
   la edad." + `Nota:` "al examen físico se evidencia defecto aponeurótico umbilical. Se sugiere valoración oportuna según edad por cirujano
   pediatra." (pidió **quitar el motivo de referencia del pediatra**). `--ancho-img 6.6 --compacto`.
+- **Abdominal de adulta gestante: esteatosis grado I, colecistectomizada, litiasis RD + microlitiasis RI** (aprobado 2026-12-31, San José,
+  adulta joven, 5 fotos H, P (sin nombre en pantalla, código de estudio), RD (5 = lito 3.64 mm), RI+B (bazo 2+3 = largo, 4 = transv), V).
+  Hígado: "…parénquima homogéneo con aumento difuso leve de la ecogenicidad respecto a la corteza renal, **sugestivo de esteatosis hepática
+  grado I** (justo después de la ecogenicidad, no al final), con adecuada visualización de las paredes de los vasos portales y del
+  diafragma…". Sin foto de vesícula → él dijo "Vesícula Biliar: no posee por antecedente quirúrgico previo." Dictó microlitiasis bilateral
+  pero el lito RD medía 0.36 cm → `2) Litiasis renal derecha de 0.36 cm y microlitiasis renal izquierda.` (se le avisó y aprobó sin
+  cambiarlo). `1) Esteatosis hepática grado I.` + `Nota:` "paciente gestante de 20 semanas de embarazo aproximadamente." (sin sugerencia,
+  sin "Resto de estructuras…", sin útero). Vejiga 49 cc "semiplenificada". `--ancho-img 6.6 --compacto`.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
