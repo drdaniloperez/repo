@@ -358,7 +358,8 @@ si no lo tengo en la sesión.
   diafragma…". Sin foto de vesícula → él dijo "Vesícula Biliar: no posee por antecedente quirúrgico previo." Dictó microlitiasis bilateral
   pero el lito RD medía 0.36 cm → `2) Litiasis renal derecha de 0.36 cm y microlitiasis renal izquierda.` (se le avisó y aprobó sin
   cambiarlo). `1) Esteatosis hepática grado I.` + `Nota:` "paciente gestante de 20 semanas de embarazo aproximadamente." (sin sugerencia,
-  sin "Resto de estructuras…", sin útero). Vejiga 49 cc "semiplenificada". `--ancho-img 6.6 --compacto`.
+  sin "Resto de estructuras…", sin útero). Vejiga 49 cc "semiplenificada". Tras el PDF pidió **imágenes más grandes y con mayor
+  definición** → `mejorar_imagenes.py` (hq/*.png) + `--ancho-img 7.6 --compacto`: las 5 caben en la pág. 2.
 - **Partes blandas: hernia inguinal pediátrica sin imágenes** (2026-11-12, PDVSA): introducción "… examinando región
   inguinal bilateral:", un párrafo por lado ("Region inguinal derecha:" con Valsalva, protrusión de epiplón por anillo
   permeable que no alcanza bolsa escrotal y regresa a cavidad; lado sano con anillo no permeable; testículos en bolsa) →
