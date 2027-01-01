@@ -22,6 +22,7 @@ IDX_ANCLA = ROTACION.index(CFG["ancla"]["guardia"])
 DIAS = ["Lunes", "Martes", "Miércoles", "Jueves", "Viernes", "Sábado", "Domingo"]
 CONSULTA = {DIAS.index(d): n for n, d in CFG["consulta_fija"].items()}  # weekday -> nombre
 QX = DIAS.index(CFG["dia_quirofano"])
+FERIADOS = {dt.date.fromisoformat(k): v for k, v in CFG.get("feriados", {}).items()}
 COLOR = CFG["colores"]
 MESES = ["", "Enero", "Febrero", "Marzo", "Abril", "Mayo", "Junio", "Julio", "Agosto",
          "Septiembre", "Octubre", "Noviembre", "Diciembre"]
@@ -48,7 +49,10 @@ def html_mes(año, mes):
             wd, g = d.weekday(), guardia(d)
             stats[g]["g"] += 1
             cls, cuerpo = "cell", chip("Guardia", g)
-            if wd >= 5:
+            if d in FERIADOS:  # feriado: solo guardia, sin consulta ni quirófano
+                cls += " fer"
+                cuerpo += f'<div class="ferbar">FERIADO<br><span>{FERIADOS[d]}</span></div>'
+            elif wd >= 5:
                 cls += " fs"
                 stats[g]["fs"] += 1
             elif wd == QX:
@@ -91,6 +95,9 @@ header img{{height:86px}}
 .num{{font-size:34px;line-height:1.05;font-weight:800;color:#1d2433}}
 .chip{{border-radius:8px;padding:5px 9px;font-size:24px;line-height:1.15;display:flex;flex-direction:column}}
 .chip .tag{{font-size:14px;font-weight:700;text-transform:uppercase;letter-spacing:.6px;opacity:.8}}
+.cell.fer{{background:#f5f6f9}}
+.ferbar{{background:#5a6478;color:#fff;font-weight:800;font-size:18px;line-height:1.2;letter-spacing:.4px;text-align:center;border-radius:8px;padding:8px 4px}}
+.ferbar span{{font-weight:600;font-size:15px;letter-spacing:0}}
 .qxbar{{background:#D7322B;color:#fff;font-weight:800;font-size:18px;line-height:1.2;letter-spacing:.4px;text-align:center;border-radius:8px;padding:9px 4px}}
 .pie{{display:flex;gap:28px;margin-top:24px;align-items:flex-start}}
 table{{border-collapse:collapse;font-size:23px;flex:1.4}}

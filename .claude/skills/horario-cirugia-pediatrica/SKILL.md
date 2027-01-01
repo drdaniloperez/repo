@@ -11,6 +11,9 @@ description: Genera el horario mensual (imagen PNG + PDF con logo PDVSA) de guar
 - **Consulta fija, 1 por semana:** lunes Pérez · miércoles Marín · jueves Santana · viernes Arreaza.
 - **Martes:** quirófano electivo, sin consulta (la guardia sí corre).
 - **Sábado y domingo:** solo guardia.
+- **Feriados:** solo guardia, sin consulta ni quirófano; la celda dice "FERIADO" y el nombre.
+  Se anotan en `feriados` de `scripts/config.json` (fecha → nombre). Antes de generar un mes,
+  pregunta a Danilo si hay feriados ese mes que no estén en la lista y agrégalos.
 
 Todo esto está en `scripts/config.json`; si algo cambia (nuevo especialista, otro día de consulta,
 intercambio permanente de guardia), **edita config.json** (si cambia el orden, mueve también el

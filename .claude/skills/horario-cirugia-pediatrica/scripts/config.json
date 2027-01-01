@@ -9,6 +9,9 @@
     "Arreaza": "Viernes"
   },
   "dia_quirofano": "Martes",
+  "feriados": {
+    "2027-01-01": "Año Nuevo"
+  },
   "colores": {
     "Pérez": ["#DCE8FB", "#1F4E9C"],
     "Santana": ["#D9F2E3", "#1B6B3E"],
